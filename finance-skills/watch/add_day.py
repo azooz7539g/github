@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Add one day's reviewed skills to new.json.
+"""Add one day's reviewed skills to ../new.json, the guide's section of new skills.
 
   add_day.py DATE ITEMS.json    ITEMS.json is a list of items; [] records a day with nothing suitable
 
 Each item: name, repo, fits (yes|later|optional), what, why, note, key (true|false).
-Optional: path, created, stars, skill (the --skill name; "" installs the whole repository).
+Optional: path, created, stars, cmd.
 cmd replaces the copied npx command when a skill needs files outside its own folder.
 Skills already listed are left out. Nothing personal goes in here: the repository is public.
 """
 import datetime, json, pathlib, re, sys
 
-F = pathlib.Path(__file__).resolve().parent / "new.json"
+F = pathlib.Path(__file__).resolve().parent.parent / "new.json"
 NEED = ("name", "repo", "fits", "what", "why", "note", "key")
 
 date, src = sys.argv[1], json.load(open(sys.argv[2], encoding="utf-8"))
@@ -24,7 +24,7 @@ for i in src:
         sys.exit(f"{i.get('name')}: missing {miss}")
     if i["fits"] not in ("yes", "later", "optional") or not isinstance(i["key"], bool):
         sys.exit(f"{i['name']}: bad fits or key")
-    if not re.fullmatch(r"[\w.-]+/[\w.-]+", i["repo"]) or not re.fullmatch(r"[\w .-]*", i.get("skill", i["name"])):
+    if not re.fullmatch(r"[\w.-]+/[\w.-]+", i["repo"]) or not re.fullmatch(r"[\w .-]+", i["name"]):
         sys.exit(f"{i['name']}: bad repo or skill name")
     if (i["repo"].lower(), i["name"].lower()) not in have:
         have.add((i["repo"].lower(), i["name"].lower()))
