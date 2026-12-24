@@ -1,0 +1,47 @@
+{
+ "checked": "2026-12-24",
+ "days": [
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "name": "financial-calculator",
+     "repo": "tonyxianyuan/fintech-research-skills",
+     "path": "skills/financial-calculator",
+     "fits": "yes",
+     "what": "تحسب NPV وIRR وWACC وCAPM وDCF والسندات والنسب المالية بكود Python، مو بتخمين المساعد.",
+     "why": "تحل المسألة بيدك ثم تراجع جوابك عليها. مواضيعها قريبة من FMVA.",
+     "note": "جُرّبت على 10 مسائل معروفة الجواب وطلعت كلها صحيحة. تحسب فقط، فلازم تعطيها الأرقام.",
+     "key": false,
+     "created": "2026-12-18",
+     "stars": 1
+    },
+    {
+     "name": "business-investment-due-diligence",
+     "repo": "AlfredQianQian/Business-Investment-Intelligence",
+     "path": "",
+     "fits": "later",
+     "what": "تحلل الشركة على ست مراحل، من القطاع إلى قرار الاستثمار، وتربط كل استنتاج بدليله.",
+     "why": "تتعلم كتابة تحليل مقنع وكشف ضعف جودة الأرباح.",
+     "note": "مستواها متقدم. الأفضل بعد إتقان القوائم المالية. ما جُرّبت، قُرئت تعليماتها فقط.",
+     "key": false,
+     "created": "2026-11-30",
+     "stars": 10
+    },
+    {
+     "name": "invest-like-buffett",
+     "repo": "thesarthakkumar/invest-like-buffett",
+     "path": "",
+     "fits": "optional",
+     "what": "تشرح مبادئ بافيت بأمثلة حقيقية، وتفحص السهم والمحفظة بقواعده.",
+     "why": "لغتها للمبتدئين، وتفهم منها الخندق التنافسي وهامش الأمان.",
+     "note": "ما فيها فحص شرعي، وتحتاج المستودع كاملاً عشان تشتغل. ما جُرّبت، قُرئت تعليماتها فقط.",
+     "key": false,
+     "created": "2026-12-03",
+     "stars": 1,
+     "cmd": "/plugin marketplace add thesarthakkumar/invest-like-buffett\n/plugin install invest-like-buffett@invest-like-buffett"
+    }
+   ]
+  }
+ ]
+}
