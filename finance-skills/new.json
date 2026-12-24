@@ -40,6 +40,18 @@
      "created": "2026-12-03",
      "stars": 1,
      "cmd": "/plugin marketplace add thesarthakkumar/invest-like-buffett\n/plugin install invest-like-buffett@invest-like-buffett"
+    },
+    {
+     "name": "company-teardown",
+     "repo": "andreworia/claude-finance-skills",
+     "path": "skills/company-teardown",
+     "fits": "yes",
+     "what": "تفكك الشركة من ست زوايا: الإيرادات والتكاليف ورأس المال والعملاء والمنافسة والحوكمة.",
+     "why": "تعلمك تفهم كيف تربح الشركة فعلاً قبل ما تبني نموذجاً أو تقيّمها، وفيها جسر من EBITDA إلى النقد الحر.",
+     "note": "ليست جديدة على GitHub، مختارة من الفهرس الإضافي. قُرئت كاملة وما جُرّبت. ما تجلب بيانات، فأعطها التقرير السنوي للشركة.",
+     "key": false,
+     "created": "2026-09-08",
+     "stars": 32
     }
    ]
   }

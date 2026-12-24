@@ -24,6 +24,7 @@ repo:azharthegreat/netsuite-agent-skills
 repo:beatriznunes-dev/skill_finance
 repo:bharinosha/stock-research
 repo:bhattdipen9/financial-modeling-workflow
+repo:blature/vigil-trading-skills
 repo:brunogallo/poe-build-skill
 repo:buildsense-ai/pre-dd-workbench
 repo:butterflydive/dlrxdv
@@ -58,6 +59,7 @@ repo:fast-forward-innovation/accounting-migration-skills
 repo:fenderxu/stock-workflow-kit
 repo:forcechelocate/zlcdum
 repo:forcescreenconceal83/gjmmdl
+repo:forcescreenconceal83/lxoqor
 repo:gabrieltomazia/financeiro-skill
 repo:garageinc/fintech-agent-boilerplate
 repo:gatsby311/finance-research-workflow
@@ -150,6 +152,7 @@ repo:smyers6/finance-accounting-ats-scan
 repo:spirittocrack/ysaode
 repo:students-of-local/ivo
 repo:suhankotharkar/nse-trader-ai
+repo:supercalculator-org/epitaxial-growth-thickness-control-calc
 repo:swingandmix/trueo-skill
 repo:the-tiger-dev/nifty-options-alerts
 repo:theorchart/orchart-mcp
@@ -157,6 +160,7 @@ repo:thesarthakkumar/invest-like-buffett
 repo:timhong01/taiwan-labor-insurance-skill
 repo:tonyxianyuan/fintech-research-skills
 repo:tonyyong/skillplexity
+repo:trackergroknit/eybbni
 repo:trackergroknit/uqyold
 repo:urikeshet/ucd-core-impact-skill
 repo:viprasol-tech/claude-ai-trading-agent-skills
@@ -928,6 +932,7 @@ skill:etlaq/saudi-context-skill/saudi-context
 skill:everyinc/charlie-cfo-skill/charlie
 skill:eveyz/agentskills/yfinance-market-data
 skill:evilhill/equity-research-skill/equity-research-skill-v1-2
+skill:eyadsibai/ltk/startup-financial-modeling
 skill:faberlens/hardened-skills/edgartools-hardened
 skill:faberlens/hardened-skills/personal-finance-hardened
 skill:fabio29t/trading-skills/edge-candidate-agent
@@ -1426,6 +1431,7 @@ skill:kylin985ti/china-accounting-skills/cash-flow
 skill:kylin985ti/china-accounting-skills/chart-of-accounts
 skill:kylin985ti/china-accounting-skills/income-tax
 skill:kylin985ti/china-accounting-skills/journal-entry
+skill:kylin985ti/china-accounting-skills/profit-loss
 skill:kylin985ti/china-accounting-skills/tax-rates-reference
 skill:kylin985ti/china-accounting-skills/vat-accounting
 skill:labdotsa/skills/financial-modeling
@@ -2387,6 +2393,7 @@ skill:tanghuaizhe/deep-equity-research/deep-equity-research
 skill:tangweigang-jpg/doramagic-skills/sec-edgar-tools
 skill:tangweigang-jpg/doramagic-skills/yfinance-market-data
 skill:tauricresearch/tradingagents/dcf-valuation
+skill:tauricresearch/tradingagents/relative-valuation
 skill:tawf-labs/agent_skills/sharia-screening
 skill:tawf-labs/agent_skills/zakat-calculator
 skill:taxueseek/taxue-invest/fund-investment-guide
@@ -2538,6 +2545,7 @@ skill:viethahong/business-skills/unit-economics
 skill:vimukthirajapaksha/agent-skills/set-up-wso2-open-banking
 skill:vinceservidad/marketingskills/17-unit-economics
 skill:vinitjhawar/opencouncil/cfo
+skill:viprasol-tech/claude-trading-skills/position-sizing
 skill:viprasol-tech/financial-statement-analysis/financial-statement-analysis
 skill:virattt/dexter/dcf-valuation
 skill:vishalmdi/ai-hedge-fund/ben-graham
