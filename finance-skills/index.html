@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<title>دليل مهارات المالية</title>
+<meta name="claude:search" content="دليل عربي لمهارات المالية المنشورة على GitHub للمساعد Claude. يبحث القارئ ويصفّي 314 مهارة مشروحة حسب الموضوع، ويقرأ وش تسوي كل مهارة وكيف تفيده، وينسخ أمر التثبيت. فيه مسار تعلم على شكل خط مترو وفهرس لمهارات إضافية. Arabic finance skills directory, catalogue.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1116);--ink:light-dark(#111,#f2f3f5);--mute:light-dark(#555c66,#a5adb9);--line:light-dark(#d9dce1,#2b313b);--soft:light-dark(#f3f4f6,#181d25);--red:light-dark(#d91e17,#ff5a52);--blue:light-dark(#0a5cff,#6f9fff);--amber:#ffb400;--green:light-dark(#007a44,#35c67f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*,:before{box-sizing:border-box;min-width:0}html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+h1{font-size:clamp(32px,5vw,50px);line-height:1.2;margin:0 0 10px;font-weight:700}h2{font-size:26px;line-height:1.3;margin:0 0 6px}
+p{margin:0 0 10px;max-width:68ch}a{color:var(--blue)}
+header{padding-block:36px 8px}
+.route{list-style:none;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.route:before{content:"";position:absolute;top:11px;inset-inline:0;height:12px;border-radius:6px;background:var(--red)}
+.route li{padding-top:46px;position:relative;padding-inline-end:14px}
+.route li:before{content:"";position:absolute;top:0;inset-inline-start:0;width:34px;height:34px;border-radius:50%;background:var(--bg);border:8px solid var(--ink)}
+.route b{display:block;line-height:1.35}.route span{display:block;font-size:14px;color:var(--mute);line-height:1.5}
+.route button{all:unset;cursor:pointer;color:var(--blue);font:14px ui-monospace,Menlo,monospace;direction:ltr;text-align:right;overflow-wrap:anywhere;padding-block:10px;text-decoration:underline;text-underline-offset:3px}
+.tools{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:30px;padding-block:16px;background:var(--soft)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=search]{flex:1 1 260px;height:48px;font:inherit;padding-inline:14px;border:2px solid var(--ink);border-radius:8px;background:var(--bg);color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips button,.tog,.more{font:500 15px/1 inherit;font-family:inherit;min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true],.tog[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips small{opacity:.65;margin-inline-start:5px;font-size:13px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+main{padding-block:26px 50px}
+section.g{margin-bottom:38px}section.g>h2{display:flex;gap:12px;align-items:center}section.g>h2:before{content:"";width:38px;height:12px;border-radius:6px;background:var(--c)}
+.list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:44px}
+article{border-top:1px solid var(--line);padding-block:14px;display:flow-root}
+article h3{margin:0;font:600 16px/1.5 ui-monospace,Menlo,Consolas,monospace;direction:ltr;text-align:right;overflow-wrap:anywhere}
+article h3 a{color:var(--ink);text-underline-offset:4px}
+article p{margin:4px 0 0}article .b{color:var(--mute)}article .b b{color:var(--ink);font-weight:500}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;font-size:14px;color:var(--mute);margin-top:6px}
+.meta .on{color:var(--green);font-weight:500}.meta .key{color:var(--red);font-weight:500}.meta bdi{direction:ltr}
+.meta button{all:unset;cursor:pointer;color:var(--blue);min-height:44px;display:inline-flex;align-items:center;margin-block:-8px;text-decoration:underline;text-underline-offset:3px}
+.meta button:focus-visible,.route button:focus-visible{outline:3px solid var(--blue)}
+#count{margin:0 0 18px;color:var(--mute)}
+.rest p{direction:ltr;text-align:left;font-size:15px;color:var(--mute)}.rest h3{text-align:left}.rest .meta{direction:ltr}
+table{border-collapse:collapse;width:100%}th,td{text-align:start;padding:9px 6px;border-top:1px solid var(--line);vertical-align:top}th{border:0;font-weight:500;color:var(--mute);font-size:14px}td a{direction:ltr;display:inline-block;overflow-wrap:anywhere;text-align:left}
+td{font-variant-numeric:tabular-nums}
+.tips{background:var(--soft);border-top:1px solid var(--line);padding-block:36px}.tips .two{display:grid;grid-template-columns:1fr 1fr;gap:20px 50px}ul{margin:6px 0;padding-inline-start:20px}li{margin-bottom:6px}.route li{margin:0}
+code{direction:ltr;unicode-bidi:isolate;background:var(--soft);padding:1px 6px;border-radius:4px;font-size:14px;overflow-wrap:anywhere}.tips code{background:var(--bg)}
+@media(max-width:760px){.list,.tips .two{grid-template-columns:minmax(0,1fr)}
+.route{grid-template-columns:minmax(0,1fr)}.route:before{top:6px;bottom:20px;height:auto;width:12px;inset-inline:11px auto}.route li{padding:2px 50px 14px 0}.route button{padding-block:6px}
+table{font-size:14px}.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.chips button{flex:none}}
+</style></head><body>
+<header><div class="in">
+<h1>مهارات المالية على GitHub، مشروحة بالعربي</h1>
+<p>314 مهارة تأكدت أنها موجودة في مستودعاتها، ومع كل وحدة: وش تسوي وكيف تفيدك. إذا أنت في بداية التعلم، امشِ على هذا الخط محطة محطة.</p>
+<ol class="route" id="route"></ol>
+</div></header>
+<div class="tools"><div class="in">
+<div class="row"><input type="search" id="q" aria-label="ابحث في المهارات" placeholder="ابحث: زكاة، تقييم، dcf، محفظة"><button class="tog" id="fi" aria-pressed="false">عندك الآن</button><button class="tog" id="fk" aria-pressed="false">بدون مفتاح أو اشتراك</button></div>
+<div class="chips" id="chips"></div></div></div>
+<main class="in"><p id="count" aria-live="polite">جارٍ تحميل القائمة…</p><div id="out"></div></main>
+<div class="tips"><div class="in two">
+<div><h2>قبل ما تثبّت</h2><ul>
+<li>اقرأ ملف <code>SKILL.md</code> أولاً. المهارة تعليمات ينفذها المساعد على جهازك.</li>
+<li>كثرة المهارات المتشابهة تربك الاختيار. خمس أو ست تكفي للبداية.</li>
+<li>لا تربط حساب وسيط حقيقي بمهارة تداول وأنت تتعلم. استخدم الحساب التجريبي.</li>
+<li>افتح رابط المستودع نفسه، لأن أسماء مشابهة قد تكون نسخاً معدّلة.</li></ul></div>
+<div><h2>حدود هذا الدليل</h2><ul>
+<li>ما أحد يقدر يحصر كل المهارات. الجديد ينزل يومياً، وهذي حالة 24 ديسمبر 2026.</li>
+<li>قرأت أوصاف المهارات وعيّنة من محتواها، وبحثت آلياً عن أنماط خطرة في 15 مستودعاً. ما شغّلت المهارات ولا دققت كل سطر.</li>
+<li>علامة «يحتاج مفتاحاً» تعني حساباً أو اشتراكاً في مصدر بيانات. قد تطلب مهارات أخرى مفتاحاً لبعض الميزات.</li>
+<li>نتائج الفحص الشرعي والزكاة والضريبة تقدير يحتاج مراجعة مختص. وليس في الدليل توصية استثمار.</li></ul></div>
+</div></div>
+<script>
+{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const T=[['learn','ابدأ من هنا'],['analysis','تحليل الشركات'],['valuation','التقييم والنمذجة'],['earnings','النتائج والأبحاث'],['portfolio','المحافظ والمخاطر'],['macro','السندات والاقتصاد'],['islamic','المالية الإسلامية'],['saudi','السوق السعودي'],['personal','ماليتك الشخصية'],['accounting','المحاسبة'],['ib','الصفقات والبنوك'],['startup','الشركات الناشئة'],['trading','الأسهم والتداول'],['options','الخيارات'],['quant','التحليل الكمّي'],['data','مصادر البيانات'],['compliance','الامتثال']];
+const C=['--red','--blue','--amber','--green'];
+const R=[['المال والزمن','ليش ريال اليوم أغلى من ريال بكرة','time-value-of-money'],['القوائم المالية','تقرأ أرباح الشركة ونقدها','financial-statements'],['تحليل شركة','نسب واتجاهات على شركة حقيقية','financial-analyst'],['التقييم','كم تسوى الشركة؟','dcf-model'],['المحفظة','توزيع المال والمخاطر','asset-allocation'],['الضوابط الشرعية','أسباب المنع والجواز','sharia-finance-principles']];
+$('route').innerHTML=R.map(r=>`<li><b>${r[0]}</b><span>${r[1]}</span><button data-q="${r[2]}">${r[2]}</button></li>`).join('');
+let st={t:'learn',q:'',i:0,k:0},S=[],X=[],P=[];
+const nrm=s=>s.toLowerCase().replace(/[\u064b-\u0652]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي');
+const url=(r,p)=>'https://github.com/'+r+(p?'/tree/HEAD/'+p.split('/').map(encodeURIComponent).join('/'):'');
+const cmd=(r,n)=>`npx skills add ${r} --skill ${/\s/.test(n)?'"'+n+'"':n}`;
+const card=s=>`<article><h3><a href="${esc(url(s.r,s.p))}">${esc(s.n)}</a></h3><p>${esc(s.w)}</p><p class="b"><b>كيف تفيدك:</b> ${esc(s.b)}</p><div class="meta">${s.i?'<span class="on">عندك الآن</span>':''}${s.k?'<span class="key">يحتاج مفتاحاً أو اشتراكاً</span>':''}<bdi>${esc(s.r)}</bdi>${s.x?`<span>${s.x.toLocaleString('en')} تثبيت</span>`:''}${s.i?'':s.m?'<span>دليل نصي، افتح الرابط</span>':`<button data-c="${esc(cmd(s.r,s.n))}">انسخ أمر التثبيت</button>`}</div></article>`;
+const rcard=x=>`<article><h3><a href="${esc(url(x[0],x[2]))}">${esc(x[1])}</a></h3><p>${esc(x[3]||'No description in the skill file.')}</p><div class="meta"><bdi>${esc(x[0])}</bdi></div></article>`;
+let lim=60;
+function draw(){
+ const q=nrm(st.q.trim()),w=q.split(/\s+/).filter(Boolean);
+ const base=S.filter(s=>(!st.i||s.i)&&(!st.k||!s.k)&&w.every(k=>s.z.includes(k)));
+ const n=k=>base.filter(s=>s.t===k).length,xs=X.filter(x=>w.every(k=>x[4].includes(k)));
+ $('chips').innerHTML=[['all','الكل',base.length],...T.map(t=>[t[0],t[1],n(t[0])]),['rest','فهرس إضافي بالإنجليزي',xs.length],['repos','المستودعات',P.length]].map(c=>`<button data-t="${c[0]}" aria-pressed="${st.t===c[0]}">${c[1]}<small>${c[2]}</small></button>`).join('');
+ $('fi').setAttribute('aria-pressed',!!st.i);$('fk').setAttribute('aria-pressed',!!st.k);
+ let h='',m='';
+ if(st.t==='rest'){m=`${xs.length} مهارة إضافية من المستودعات نفسها، بوصف مؤلفيها الإنجليزي. كثير منها يكرر المشروح أو متخصص جداً.`;h=`<div class="list rest">${xs.slice(0,lim).map(rcard).join('')}</div>${xs.length>lim?`<button class="more" id="more">اعرض ${Math.min(60,xs.length-lim)} أخرى</button>`:''}`}
+ else if(st.t==='repos'){m='المستودعات اللي شرحت منها، مرتبة بالنجوم. النجوم مقياس شهرة وليست ضمان جودة.';h=`<table><thead><tr><th>المستودع</th><th>النجوم</th><th>آخر تحديث</th><th>المشروح هنا</th></tr></thead><tbody>${[...P].sort((a,b)=>b[1]-a[1]).map(p=>`<tr><td><a href="${esc(url(p[0]))}">${esc(p[0])}</a></td><td>${p[1].toLocaleString('en')}</td><td><bdi>${esc(p[2])}</bdi></td><td>${p[3]}</td></tr>`).join('')}</tbody></table>`}
+ else{const show=T.map((t,i)=>[t,i,base.filter(s=>s.t===t[0])]).filter(g=>g[2].length&&(st.t==='all'||st.t===g[0][0]));
+  const c=show.reduce((a,g)=>a+g[2].length,0);m=c?`عدد المهارات المعروضة: ${c}`:`لا نتائج هنا. ${base.length?'اضغط «الكل» لعرض '+base.length+' في مواضيع أخرى.':'جرّب كلمة أقصر أو أوقف التصفية.'}`;
+  h=show.map(([t,i,l])=>`<section class="g" style="--c:var(${C[i%4]})"><h2>${t[1]}</h2><div class="list">${l.map(card).join('')}</div></section>`).join('')}
+ $('count').textContent=m;$('out').innerHTML=h}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.t){st.t=b.dataset.t;lim=60;draw();document.querySelector(`[data-t="${st.t}"]`).focus()}
+ else if(b.dataset.q){st={t:'all',q:b.dataset.q,i:0,k:0};$('q').value=st.q;draw();$('q').scrollIntoView({block:'start'})}
+ else if(b.id==='fi'){st.i=+!st.i;if(st.i)st.t='all';draw()}else if(b.id==='fk'){st.k=+!st.k;draw()}
+ else if(b.id==='more'){lim+=60;draw()}
+ else if(b.dataset.c){const o='انسخ أمر التثبيت';navigator.clipboard.writeText(b.dataset.c).then(()=>{b.textContent='تم النسخ'},()=>{b.textContent=b.dataset.c}).then(()=>setTimeout(()=>{if(b.textContent==='تم النسخ')b.textContent=o},1800))}});
+$('q').addEventListener('input',e=>{const was=st.q;st.q=e.target.value;if(!was&&st.q&&st.t!=='rest')st.t='all';lim=60;draw()});
+const h=self.claude?.hot;h?.snapshot(()=>({st}));
+const start=d=>{if(d?.st){st={...st,...d.st};$('q').value=st.q}
+ const g=f=>fetch(f).then(r=>{if(!r.ok)throw r.status;return r.json()});
+ Promise.all([g('skills.json'),g('rest.json'),g('repos.json')]).then(([a,b,c])=>{const L=Object.fromEntries(T);S=a.map(s=>({...s,z:nrm([s.n,s.n.replace(/-/g,' '),s.w,s.b,s.r,L[s.t]].join(' '))}));X=b.map(x=>[...x,nrm([x[1],x[1].replace(/-/g,' '),x[3],x[0]].join(' '))]);P=c;draw()}).catch(()=>{$('count').textContent='تعذر تحميل القائمة. أعد تحميل الصفحة.'})};
+h?.ready?h.ready(start):start(h?.data);
+}
+</script></body></html>
