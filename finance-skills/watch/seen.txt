@@ -12,6 +12,7 @@ repo:aikidojunky/gex-valuation-screen
 repo:aishwariyakk/adk-agent-hillclimbing-autoraters
 repo:akshtx/claude-trading-skills-india
 repo:alfredqianqian/business-investment-intelligence
+repo:algermakiputin/personal-finance-skills
 repo:amaanfysal/stock-trading-agent
 repo:amakaio/accounting-skills
 repo:aman4india/trading-skills
@@ -22,6 +23,7 @@ repo:askmikeai/personal-finance-skill
 repo:authrain-cloud-abdullahformuli/trading_skills
 repo:azharthegreat/netsuite-agent-skills
 repo:beatriznunes-dev/skill_finance
+repo:benthepythondev00/coingecko-crypto-intelligence-skill
 repo:bharinosha/stock-research
 repo:bhattdipen9/financial-modeling-workflow
 repo:blature/vigil-trading-skills
@@ -33,6 +35,7 @@ repo:charlie-bu/personal-finance
 repo:chekibjomni-design/sage-x3-skills
 repo:cheng2020qian/buffett-shareholder-letters
 repo:chieftaindisconnect/nhcraq
+repo:chihabme/finance-explainer-skill
 repo:chingfeng2021/claude-financial-data-skill
 repo:chiyu2424/tw-stock-analysis-skill
 repo:cloudsquid/finance-skill-library
@@ -53,6 +56,7 @@ repo:engalhassan404/fx-trader-skill
 repo:etherstrings/hk-cigarbutt-daimi
 repo:etherstrings/us-lowpos-fig
 repo:eticastudio/agents-in-production
+repo:evelygoodwin/etsy-mcp-server
 repo:f43d/agy-usstock
 repo:fairvenue/stock-analysis
 repo:fast-forward-innovation/accounting-migration-skills
@@ -92,12 +96,14 @@ repo:kunguma-vishnu/trading-skills
 repo:kylonai/self-driving-finance
 repo:lh2-ai/finance-profiler-l1
 repo:lilikevin/finance-manager
+repo:litmustrade/litmus-trade-skill
 repo:longyun001/multi-agent-stock-analysis
 repo:loopfour/loopfour-plugin
 repo:maassaf/claude-trading-skills
 repo:macroplane/ai-finance-and-trading-skills
 repo:makeev/alphai-holiday-skills
 repo:manjotsuri-20/india-trader-skill
+repo:marciosaraujo/skill-consultor-financeiro
 repo:markettrace/markettrace-trading-skills
 repo:maruftak/honest-stock-analyst
 repo:matveygreschner/taxkit
@@ -115,6 +121,7 @@ repo:niftytrader36/india-swing-trader
 repo:nikhilmungale/arthalens
 repo:nimisha-19/daily-market-brief
 repo:niravrvaghasiya/trading-research-skills
+repo:nitroxinteligence/skill-finance-builder
 repo:nour-darwiche/arabic-financial-reports-skill
 repo:nurmuhammadou/institutional-slidecraft
 repo:nurs313/kz-finance-skills
@@ -134,6 +141,7 @@ repo:relativityai/relativity-hub
 repo:relocash/finplan-skill
 repo:rendergoblin-112/animated-money-docs
 repo:richkeyricks/autonomous-agentic-ai-io-income-outcome-skill
+repo:risootooo/nse-claude-skills
 repo:rksingh29/claude-trading-skills-nse
 repo:rksingh29/mcp-claude-trading-workflow
 repo:rubendatalized/demo-powerbi
@@ -143,12 +151,14 @@ repo:saizul/ecommerce-ops-skills
 repo:sarajdawar13-sketch/finance-analytics-projects
 repo:sazzadesrm/php-laravel-webapp-skill-sazzad
 repo:selflyx/receivables
+repo:semantius/real-estate-investment-management-playbook
 repo:seniorovercome/meexjy
 repo:seniorovercome/xmxxuy
 repo:shajikfrancis/venturemotion-skills
 repo:shiladityabiswas92/equity-research-skill
 repo:siddharthagarwal1983/claude-trading-skills-india
 repo:smyers6/finance-accounting-ats-scan
+repo:solankepratik15-alt/day-trading-skill
 repo:spirittocrack/ysaode
 repo:students-of-local/ivo
 repo:suhankotharkar/nse-trader-ai
@@ -158,10 +168,12 @@ repo:the-tiger-dev/nifty-options-alerts
 repo:theorchart/orchart-mcp
 repo:thesarthakkumar/invest-like-buffett
 repo:timhong01/taiwan-labor-insurance-skill
+repo:titodrewtoo/tamriel-coach-claude
 repo:tonyxianyuan/fintech-research-skills
 repo:tonyyong/skillplexity
 repo:trackergroknit/eybbni
 repo:trackergroknit/uqyold
+repo:ultranecromancer/zhqlxb
 repo:urikeshet/ucd-core-impact-skill
 repo:viprasol-tech/claude-ai-trading-agent-skills
 repo:viprasol-tech/claude-backtesting-skills
@@ -704,6 +716,7 @@ skill:berget1411/enable-banking-skills/enable-banking-sandbox
 skill:berget1411/enable-banking-skills/enable-banking-sweden
 skill:berget1411/enable-banking-skills/enable-banking-ui-widgets
 skill:bhala-srinivash/nse-trading-skills/technical-analysis
+skill:bighardperson/computer-science-skills-collection/finance-ops
 skill:bighardperson/computer-science-skills-collection/neodata-financial-search
 skill:binance/binance-skills-hub/binance-trading-signal
 skill:binance/binance-skills-hub/derivatives-trading-coin-futures
@@ -991,6 +1004,7 @@ skill:forexgod21/yvyc-claude-skills/utility-control-protocol
 skill:forexgod21/yvyc-claude-skills/utility-drift-detector
 skill:forexgod21/yvyc-claude-skills/value-convergence-guard
 skill:forexgod21/yvyc-claude-skills/viral-content-design-director
+skill:forexnewsradar/forexnewsradar-mcp/forexnewsradar-macro-gate
 skill:foryourhealth111-pixel/vibe-skills/edgartools
 skill:foundationalresearch/skills/credit-analysis
 skill:foundationalresearch/skills/dcf-valuation
@@ -1423,6 +1437,7 @@ skill:kryhr/26-quant-trading-skills/backtest-result-authenticity-audit
 skill:kryhr/26-quant-trading-skills/backtest-vs-broker-fill-reconciliation
 skill:kryhr/26-quant-trading-skills/live-vs-backtest-drift-monitoring
 skill:kryhr/26-quant-trading-skills/market-data-sourcing
+skill:kryhr/26-quant-trading-skills/position-sizing-and-risk-management
 skill:kukapay/crypto-skills/trading-strategist
 skill:kwp-lab/finance-agent-skills/sec-edgar-skill
 skill:kyegomez/swarms/financial-analysis
@@ -1701,6 +1716,7 @@ skill:modelscope.cn/stock-analysis-skill
 skill:modelscope.cn/yahoo-finance
 skill:modelstudioai/skills/financial-expert
 skill:modu-ai/moai-cowork/finance-personal-tax-saver
+skill:mohammadn12/vexora-ai-skills/invoice-receipt-bookkeeping-auto-extractor
 skill:mohammadn12/vexora-ai-skills/multi-timeframe-stock-crypto-forex-scanner
 skill:mohitagw15856/pm-claude-skills/bookkeeping-categorization
 skill:mohitagw15856/pm-claude-skills/budget-builder
@@ -2536,6 +2552,7 @@ skill:unbelievablet/topxai-equity-research/topxai-equity-research
 skill:unusualwhales.com/uw-earnings-vol-scan
 skill:uqpay/uqpay-cli/uqpay-banking
 skill:usecallback/vibefounder-skills/checking-venture-fit
+skill:vaam-apps/aa-ssdlc/aa-context-budget
 skill:vasilyu1983/ai-agents-public/startup-finance-ops
 skill:verasuperhub/stat-research-pipeline/vera-data-cfa-generating
 skill:verasuperhub/stat-research-pipeline/vera-data-cfa-pipelining

@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24",
+ "checked": "2026-12-25",
  "days": [
   {
    "date": "2026-12-25",
@@ -63,6 +63,31 @@
      "note": "مختارة لعمل المحلل المالي. تفيدك بعد ما تتعلم أساسيات Power BI. قُرئت وما جُرّبت.",
      "key": false,
      "stars": 42420
+    },
+    {
+     "name": "equities",
+     "repo": "JoelLewis/finance_skills",
+     "path": "plugins/wealth-management/skills/equities",
+     "fits": "yes",
+     "fa": "model",
+     "what": "تعلمك أي مضاعف تستخدم مع أي شركة: P/B للبنوك وEV/EBITDA للصناعة وغيرها، مع ترتيب خطوات تحليل السهم.",
+     "why": "تحميك من أشهر خطأ في التقييم: استخدام مضاعف ما يناسب القطاع.",
+     "note": "ليست جديدة على GitHub، مختارة من الفهرس الإضافي. قُرئت كاملة وما جُرّبت.",
+     "key": false,
+     "created": "2026-02-15",
+     "stars": 310
+    },
+    {
+     "name": "personal-finance-manager",
+     "repo": "algermakiputin/personal-finance-skills",
+     "path": "skills/personal-finance-manager",
+     "fits": "optional",
+     "what": "ميزانية شهرية وتدفق نقدي ونسبة ادخار وكم تقدر تصرف بأمان، والحساب بكود Python.",
+     "why": "ترتب مصروفك وتطبق فكرة التدفق النقدي على نفسك.",
+     "note": "جديدة في الفحص، وللمالية الشخصية وليست لتحليل الشركات. فيها ربط اختياري بتطبيق Hunter Vault وما تحتاجه. قُرئت تعليماتها وما جُرّبت.",
+     "key": false,
+     "created": "2026-12-02",
+     "stars": 1
     }
    ]
   },
