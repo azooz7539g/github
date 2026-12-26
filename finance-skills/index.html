@@ -51,7 +51,7 @@ table{font-size:14px}.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}
 </style></head><body>
 <header><div class="in">
 <h1>مهارات المالية على GitHub، مشروحة بالعربي</h1>
-<p>أكثر من 300 مهارة تأكدت أنها موجودة في مستودعاتها، ومع كل وحدة: وش تسوي وكيف تفيدك. قسم «الأوراق المالية والاستثمار» مرتب على مهام يوم المحلل، وقائمة «التحليل المالي» تجمع مهارات المحلل، وكلها فيها اللي عندك واللي مو عندك. والمهارات الجديدة تنضاف كل يوم في قسم «الجديد». وإذا أنت في بداية التعلم، امشِ على هذا الخط محطة محطة.</p>
+<p>أكثر من 300 مهارة تأكدت أنها موجودة في مستودعاتها، ومع كل وحدة: وش تسوي وكيف تفيدك. قسم «الأوراق المالية والاستثمار» مرتب على مهام يوم المحلل، ومهاراته ما تتكرر في الأقسام الثانية. والمهارات الجديدة تنضاف كل يوم. وإذا أنت في بداية التعلم، امشِ على هذا الخط محطة محطة.</p>
 <ol class="route" id="route"></ol>
 </div></header>
 <div class="tools"><div class="in">
@@ -92,18 +92,19 @@ let lim=60,last='';
 function draw(){
  const q=nrm(st.q.trim()),w=q.split(/\s+/).filter(Boolean);
  const base=S.filter(s=>(!st.i||s.i)&&(!st.o||!s.i)&&(!st.k||!s.k)&&w.every(k=>s.z.includes(k)));
- const n=k=>base.filter(s=>s.t===k).length,xs=X.filter(x=>w.every(k=>x[4].includes(k)));
- $('chips').innerHTML=[['iv','الأوراق المالية والاستثمار',base.filter(s=>s.iv).length],['fa','التحليل المالي',base.filter(s=>s.fa).length],['all','الكل',base.length],...T.map(t=>[t[0],t[1],n(t[0])]),['rest','فهرس إضافي بالإنجليزي',xs.length],['repos','المستودعات',P.length]].map(c=>`<button data-t="${c[0]}" aria-pressed="${st.t===c[0]}">${c[1]}<small>${c[2]}</small></button>`).join('');
+ const out=base.filter(s=>!s.iv),n=k=>out.filter(s=>s.t===k).length,any=k=>S.some(s=>!s.iv&&s.t===k),xs=X.filter(x=>w.every(k=>x[4].includes(k)));
+ $('chips').innerHTML=[['iv','الأوراق المالية والاستثمار',base.filter(s=>s.iv).length],['fa','التحليل المالي',out.filter(s=>s.fa).length],['all',q?'نتائج البحث في كل الأقسام':'بقية المهارات',q?base.length:out.length],...T.filter(t=>any(t[0])).map(t=>[t[0],t[1],n(t[0])]),['rest','فهرس إضافي بالإنجليزي',xs.length],['repos','المستودعات',P.length]].map(c=>`<button data-t="${c[0]}" aria-pressed="${st.t===c[0]}">${c[1]}<small>${c[2]}</small></button>`).join('');
  $('fi').setAttribute('aria-pressed',!!st.i);$('fo').setAttribute('aria-pressed',!!st.o);$('fk').setAttribute('aria-pressed',!!st.k);
  let h='',m='';
  if(st.t==='rest'){m=`${xs.length} مهارة إضافية من المستودعات نفسها، بوصف مؤلفيها الإنجليزي. كثير منها يكرر المشروح أو متخصص جداً.`;h=`<div class="list rest">${xs.slice(0,lim).map(rcard).join('')}</div>${xs.length>lim?`<button class="more" id="more">اعرض ${Math.min(60,xs.length-lim)} أخرى</button>`:''}`}
  else if(st.t==='repos'){m='المستودعات اللي شرحت منها، مرتبة بالنجوم. النجوم مقياس شهرة وليست ضمان جودة.';h=`<table><thead><tr><th>المستودع</th><th>النجوم</th><th>آخر تحديث</th><th>المشروح هنا</th></tr></thead><tbody>${[...P].sort((a,b)=>b[1]-a[1]).map(p=>`<tr><td><a href="${esc(url(p[0]))}">${esc(p[0])}</a></td><td>${p[1].toLocaleString('en')}</td><td><bdi>${esc(p[2])}</bdi></td><td>${p[3]}</td></tr>`).join('')}</tbody></table>`}
  else if(st.t==='iv'&&base.some(s=>s.iv)){const F=base.filter(s=>s.iv),y=F.filter(s=>s.i).length;m=`الأوراق المالية والاستثمار: ${F.length} مهارة. عندك ${y}، ومو عندك ${F.length-y}. المهارات الأساسية لمهامك تطلع أولاً.`;
-  h=IV.map(([k,n,d],i)=>[k,n,d,i,F.filter(s=>s.iv===k).sort((a,b)=>(b.co||0)-(a.co||0)||(b.i?1:0)-(a.i?1:0))]).filter(g=>g[4].length).map(([k,n,d,i,l])=>`<section class="g" style="--c:var(${C[i%4]})"><h2>${n} <small>${l.length}</small></h2><p class="when">${d}</p><div class="list">${l.map(card).join('')}</div></section>`).join('')}
- else if(st.t==='fa'&&base.some(s=>s.fa)){const F=base.filter(s=>s.fa),y=F.filter(s=>s.i).length;m=`قائمة التحليل المالي: ${F.length} مهارة. عندك ${y}، ومو عندك ${F.length-y}.`;
+  const D=F.some(s=>s.d)?S.reduce((a,s)=>s.d&&s.iv&&s.d>a?s.d:a,''):'',G=[['','أضيفت مؤخراً',D?day(D):'']],inn=s=>s.d&&s.d===D;
+  h=[...G,...IV].map(([k,n,d],i)=>[k,n,d,i,F.filter(s=>k?s.iv===k&&!inn(s):inn(s)).sort((a,b)=>(b.co||0)-(a.co||0)||(b.i?1:0)-(a.i?1:0))]).filter(g=>g[4].length).map(([k,n,d,i,l])=>`<section class="g" style="--c:var(${C[i%4]})"><h2>${n} <small>${l.length}</small></h2><p class="when">${d}</p><div class="list">${l.map(card).join('')}</div></section>`).join('')}
+ else if(st.t==='fa'&&out.some(s=>s.fa)){const F=out.filter(s=>s.fa),y=F.filter(s=>s.i).length;m=`قائمة التحليل المالي: ${F.length} مهارة. عندك ${y}، ومو عندك ${F.length-y}.`;
   h=FA.map(([k,n],i)=>[k,n,i,F.filter(s=>s.fa===k).sort((a,b)=>(b.i?1:0)-(a.i?1:0))]).filter(g=>g[3].length).map(([k,n,i,l])=>`<section class="g" style="--c:var(${C[i%4]})"><h2>${n} <small>${l.length}</small></h2><div class="list">${l.map(card).join('')}</div></section>`).join('')}
- else{const show=T.map((t,i)=>[t,i,base.filter(s=>s.t===t[0])]).filter(g=>g[2].length&&(st.t==='all'||st.t===g[0][0]));
-  const c=show.reduce((a,g)=>a+g[2].length,0);m=c?(st.t==='new'?`آخر فحص: ${day(last)}. `:'')+`عدد المهارات المعروضة: ${c}`:`لا نتائج هنا. ${base.length?'اضغط «الكل» لعرض '+base.length+' في مواضيع أخرى.':'جرّب كلمة أقصر أو أوقف التصفية.'}`;
+ else{const show=T.map((t,i)=>[t,i,(st.t==='all'&&q?base:out).filter(s=>s.t===t[0])]).filter(g=>g[2].length&&(st.t==='all'||st.t===g[0][0]));
+  const c=show.reduce((a,g)=>a+g[2].length,0);m=c?(st.t==='new'?`آخر فحص: ${day(last)}. `:'')+`عدد المهارات المعروضة: ${c}`:`لا نتائج هنا. ${base.length?'اضغط «نتائج البحث في كل الأقسام» لعرض '+base.length+'.':'جرّب كلمة أقصر أو أوقف التصفية.'}`;
   h=show.map(([t,i,l])=>`<section class="g" style="--c:var(${C[i%4]})"><h2>${t[1]}</h2>${t[0]==='new'?[...new Set(l.map(s=>s.d))].map(d=>`<h3 class="d">${esc(day(d))}</h3><div class="list">${l.filter(s=>s.d===d).map(card).join('')}</div>`).join(''):`<div class="list">${l.map(card).join('')}</div>`}</section>`).join('')}
  $('count').textContent=m;$('out').innerHTML=h}
 document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
