@@ -4,8 +4,10 @@
   add_day.py DATE ITEMS.json    ITEMS.json is a list of items; [] records a day with nothing suitable
 
 Each item: name, repo, fits (yes|later|optional), what, why, note, key (true|false).
-Optional: path, created, stars, cmd, fa.
+Optional: path, created, stars, cmd, fa, iv.
 fa puts the skill in the financial analysis list: base, read, model, report, plan or tools (see ../analysis.json).
+iv puts it in the securities and investment section: read, model, market, memo, port, deals, broker, saudi or cert
+(see ../investment.json).
 cmd replaces the copied npx command when a skill needs files outside its own folder.
 Skills already listed are left out. Nothing personal goes in here: the repository is public.
 """
@@ -27,6 +29,8 @@ for i in src:
         sys.exit(f"{i['name']}: bad fits or key")
     if i.get("fa") not in (None, "base", "read", "model", "report", "plan", "tools"):
         sys.exit(f"{i['name']}: bad fa")
+    if i.get("iv") not in (None, "read", "model", "market", "memo", "port", "deals", "broker", "saudi", "cert"):
+        sys.exit(f"{i['name']}: bad iv")
     if not re.fullmatch(r"[\w.-]+/[\w.-]+", i["repo"]) or not re.fullmatch(r"[\w .-]+", i["name"]):
         sys.exit(f"{i['name']}: bad repo or skill name")
     if (i["repo"].lower(), i["name"].lower()) not in have:
