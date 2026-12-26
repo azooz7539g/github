@@ -1,3 +1,4 @@
+repo:003sunny/day-trader-skill-india
 repo:0xethanq/crypto-trading-skills
 repo:27-daman-rgb/27-daman-rgb
 repo:7khvs47wbz-svg/trading-desk
@@ -88,12 +89,15 @@ repo:kabilesh-t/options-trader
 repo:kareem-eng-byte/egx-halal-stock-advisor-skill
 repo:karthikrshet/seed-skill
 repo:kashafhusain2008/candle-stick-technical-analysis-project
+repo:kevinchongck123/marketdash-stock-presenter
 repo:kghoff/financial-model
 repo:kingofcode-13/meridian-quant-engine
 repo:krn-gill/slay-predict-agent-kit
+repo:kumarmukesh05482-ops/tata-1mg-sql-data-analytics-project-mysql
 repo:kundan121/lean-trading-skills
 repo:kunguma-vishnu/trading-skills
 repo:kylonai/self-driving-finance
+repo:lanyangyang-1-cloud/finance-master
 repo:lh2-ai/finance-profiler-l1
 repo:lilikevin/finance-manager
 repo:litmustrade/litmus-trade-skill
@@ -112,16 +116,19 @@ repo:mecomarine/skillvault
 repo:mehdi-ib/finance-skills
 repo:mim1hat-prog/finance-skills
 repo:moeinxyz/trading212-mcp
+repo:mohabbbb/any-video-skills
 repo:mosquitozwx/stock-wave-analysis
 repo:mprabu1196-ux/invest-skills-india
 repo:mubloxi/gold-trader-skill
 repo:myappz-ai/ai-agentic-saas
+repo:nao787/trading-workbench
 repo:nickszy/invest-skills
 repo:niftytrader36/india-swing-trader
 repo:nikhilmungale/arthalens
 repo:nimisha-19/daily-market-brief
 repo:niravrvaghasiya/trading-research-skills
 repo:nitroxinteligence/skill-finance-builder
+repo:nkink/openkindart
 repo:nour-darwiche/arabic-financial-reports-skill
 repo:nurmuhammadou/institutional-slidecraft
 repo:nurs313/kz-finance-skills
@@ -136,6 +143,8 @@ repo:poetcoderjun/life-quant
 repo:portdive/skills
 repo:prathamdarda2-byte/antigravity-skills-hub
 repo:quantset/skills
+repo:ramifarhat861-svg/day-trader-skill-crypto
+repo:ramtraderbook/rtb_financial_ui_audit
 repo:redsandr/fskill
 repo:relativityai/relativity-hub
 repo:relocash/finplan-skill
@@ -164,6 +173,8 @@ repo:students-of-local/ivo
 repo:suhankotharkar/nse-trader-ai
 repo:supercalculator-org/epitaxial-growth-thickness-control-calc
 repo:swingandmix/trueo-skill
+repo:terry-melwei/jobradar-hk-gc
+repo:thatcoder-at/day-trader-skill-india
 repo:the-tiger-dev/nifty-options-alerts
 repo:theorchart/orchart-mcp
 repo:thesarthakkumar/invest-like-buffett
@@ -227,6 +238,7 @@ skill:aaron-he-zhu/aaron-marketing-skills/budget-pacing-monitor
 skill:aaron-he-zhu/aaron-marketing-skills/channel-portfolio-planner
 skill:aaronremiss661/wealth-stack/nri-wealth
 skill:abhinavbwj/skills-architects/country-saudi-arabia
+skill:aboalkeer/saudi-ux-writer/saudi-ux-writer
 skill:acantrell0523/family-office/equity-research
 skill:actionbook/rust-skills/domain-fintech
 skill:adamriofc/indonesia-business-agent-skills/accounting-basics
@@ -892,6 +904,7 @@ skill:dgunning/edgartools/edgartools
 skill:dhruvjainin/absolute/bookkeeping-automation
 skill:dhruvjainin/absolute/financial-modeling
 skill:dhruvkej9/skills/stock-analysis
+skill:digiyamaha/skills-library/dcf-valuation
 skill:distilla-ai/distilla-skills/dcf-modeling
 skill:dkyazzentwatwa/chatgpt-skills/financial-calculator
 skill:dok/restauranteur-skill/restauranteur-cfo
@@ -1718,10 +1731,12 @@ skill:modelstudioai/skills/financial-expert
 skill:modu-ai/moai-cowork/finance-personal-tax-saver
 skill:mohammadn12/vexora-ai-skills/invoice-receipt-bookkeeping-auto-extractor
 skill:mohammadn12/vexora-ai-skills/multi-timeframe-stock-crypto-forex-scanner
+skill:mohammadn12/vexora-ai-skills/saaspulse-unit-economics
 skill:mohitagw15856/pm-claude-skills/bookkeeping-categorization
 skill:mohitagw15856/pm-claude-skills/budget-builder
 skill:mohitagw15856/pm-claude-skills/consulting-banking-cv
 skill:mohitagw15856/pm-claude-skills/equity-research-note
+skill:mohitagw15856/pm-claude-skills/investing-policy-statement
 skill:mohitagw15856/pm-claude-skills/unit-economics
 skill:moinsen-dev/stock-analysis/stock-analysis
 skill:molezzz/openclaw-stock-skill/akshare-stock
@@ -2471,6 +2486,7 @@ skill:tradermonty/claude-trading-skills/drawdown-circuit-breaker
 skill:tradermonty/claude-trading-skills/dual-axis-skill-reviewer
 skill:tradermonty/claude-trading-skills/earnings-calendar
 skill:tradermonty/claude-trading-skills/earnings-trade-analyzer
+skill:tradermonty/claude-trading-skills/economic-calendar
 skill:tradermonty/claude-trading-skills/economic-calendar-fetcher
 skill:tradermonty/claude-trading-skills/edge-candidate-agent
 skill:tradermonty/claude-trading-skills/edge-concept-synthesizer
@@ -2489,6 +2505,7 @@ skill:tradermonty/claude-trading-skills/futures-position-sizer
 skill:tradermonty/claude-trading-skills/fxmacrodata-calendar
 skill:tradermonty/claude-trading-skills/ibd-distribution-day-monitor
 skill:tradermonty/claude-trading-skills/institutional-flow-tracker
+skill:tradermonty/claude-trading-skills/japan-trader-tax-guide
 skill:tradermonty/claude-trading-skills/kanchi-dividend-review-monitor
 skill:tradermonty/claude-trading-skills/kanchi-dividend-sop
 skill:tradermonty/claude-trading-skills/kanchi-dividend-us-tax-accounting
