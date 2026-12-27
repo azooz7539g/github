@@ -53,6 +53,17 @@ for ex, q, c, opt, tol in R:
     bad += not ok
     if not ok or '-v' in sys.argv: print('OK ' if ok else 'BAD', ex, q, c, opt, 'printed' if printed else 'NOT PRINTED')
 print(f'{len(R)} answers checked, {bad} mismatches')
+if len(sys.argv) > 2 and sys.argv[2].endswith('.json'):  # the option marked correct in the reels must be the computed answer
+    num = lambda s: [float(x) for x in re.findall(r'\d+\.?\d*', s.replace(',', ''))]
+    QS = {(q['exam'], q['n']): q for q in json.load(open(sys.argv[2], encoding='utf8'))}; hit = 0
+    for ex, q, c, opt, tol in R:
+        r = QS[ex, q]
+        if r.get('tf'): ok = r['ok'] is True
+        else: ok = any(abs(x - opt) < 1e-6 for x in num(re.sub('<sup>.*?</sup>', '', r['opts'][r['ok']])))
+        hit += ok; bad += not ok
+        if not ok: print('REEL ANSWER DIFFERS', ex, q, opt, r.get('opts'), r['ok'])
+    miss = [(k, o) for k, r in QS.items() for o in r.get('opts', []) for x in num(re.sub('<[^>]+>', '', o)) if not any(abs(x - y) < 1e-9 for y in num(T[k[0]]))]
+    print(f'{hit} marked answers match the computed ones; option numbers missing from the paper: {miss}')
 print('144630 q32 =', 310/340*100000, '-> none of the above (options 60000 / 100000)')
 print('144610 q22 =', .4*.4, '-> no printed option equals it (c is 0.016)')
 print('144710 q3: P(X=3)=%.4f P(X=2)=%.4f P(X<=2)=%.4f P(X<=3)=%.4f'%(pois(3,3),pois(2,3),cdf(2,3),cdf(3,3)))

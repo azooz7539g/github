@@ -1,9 +1,9 @@
 // Building blocks for a reel scene. Each returns {html}; CUT starts a new scene.
 import katex from 'katex';
 const AR = /[\u0600-\u06ff]/;
-const M = /[≈0-9A-Za-zλθ(√][0-9A-Za-zλθ().,%×+−\-=\/≤≥√²³¹⁻ᶿˣ!:… ]*[0-9A-Za-zλθ)%²³¹⁻ᶿˣ!…]/g;
+const M = /[≈0-9A-Za-zλθ(√][0-9A-Za-zλθ().,%×+−\-=\/≤≥√²³¹⁰⁴⁵⁶⁷⁸⁹⁻ᶿˣ!:… ]*[0-9A-Za-zλθ)%²³¹⁰⁴⁵⁶⁷⁸⁹⁻ᶿˣ!…]/g;
 // keep Latin/maths runs left-to-right inside Arabic text
-export const ltr = s => s.split(/(<[^>]+>|&\w+;)/).map((x, i) => i % 2 ? x : x.replace(M, m => /[≈×+−=\/≤≥:(^]/.test(m) || /[A-Za-z]/.test(m) ? `<bdi dir="ltr">${m}</bdi>` : m)).join('');
+export const ltr = s => s.split(/(<[^>]+>|&\w+;)/).map((x, i) => i % 2 ? x : x.replace(M, m => /[≈×+−=\/≤≥:(^]/.test(m) || /[A-Za-z]/.test(m) ? `<bdi dir="ltr"${m.length < 26 ? ' class="nw"' : ''}>${m}</bdi>` : m)).join('');
 const cell = s => AR.test(s) ? ltr(s) : `<bdi dir="ltr">${s}</bdi>`;
 export const CUT = {cut: true};
 export const P = s => ({html: `<div class="p">${ltr(s)}</div>`});
@@ -11,7 +11,7 @@ export const F = s => ({html: `<div class="f" dir="ltr"><span class="fit">${kate
 export const FA = s => ({html: `<div class="f fa"><span class="fit">${s}</span></div>`});
 export const fr = (a, b) => `<span class="fr"><i>${a}</i><i>${b}</i></span>`;
 export const Q = (s, src) => { const ar = (s.match(/[\u0600-\u06ff]/g) || []).length > s.length / 4;
-  return {html: `<div class="q"><div class="src">${ltr(src)}</div><div class="qt" dir="${ar ? 'rtl' : 'ltr'}">${ar ? ltr(s) : s}</div></div>`}; };
+  return {html: `<div class="q"><div class="src">${ltr(src)}</div><div class="qt" dir="${ar ? 'rtl' : 'ltr'}">${ar ? ltr(s) : s.replace(/ (=|<|×) /g, '&nbsp;$1&nbsp;')}</div></div>`}; };
 export const A = s => { const bad = s.startsWith('خطأ');
   return {html: `<div class="a"><svg viewBox="0 0 24 24">${bad ? '<path d="M5 5l14 14M19 5L5 19"/>' : '<path d="M4 13l5 5L20 6"/>'}</svg><span>${ltr(s)}</span></div>`}; };
 export const C = (xs, head) => ({html: `${head ? `<div class="p">${head}</div>` : ''}<div class="c n${xs.length}">${xs.map(x => `<div>${ltr(x)}</div>`).join('')}</div>`});

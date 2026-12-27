@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <title>ريلز أمن 1201</title>
-<meta name="claude:search" content="Arabic study reels feed for an insurance principles and risk management course. Short vertical narrated videos that work like a short-video app: swipe between reels, tap to pause, double-tap to like, hold for 2x speed. Chapters are tabs; each reel has practice questions as comments with hidden replies, plus your own comments, likes and saves. Dark, full-screen, one flat colour per chapter.">
+<meta name="claude:search" content="Arabic study reels feed for an insurance principles and risk management course. Short silent vertical videos with written explanations, covering every question of six past exams, that work like a short-video app: swipe between reels, tap to pause, double-tap to like, hold for 2x speed. Chapters are tabs; each reel has practice questions as comments with hidden replies, plus your own comments, likes and saves. Dark, full-screen, one flat colour per chapter.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Lalezar&display=swap">
@@ -31,7 +31,7 @@ nav{position:absolute;z-index:5;inset:0 0 auto;display:flex;align-items:center;g
 .bar{position:absolute;z-index:2;inset:auto 0 0;margin:auto;width:100%;max-width:560px;padding:0 12px 6px}
 .peek{display:block;width:100%;height:40px;border-radius:99px;background:color-mix(in srgb,#fff 11%,var(--g));padding:0 16px;font-size:14px;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .peek b{color:var(--hue)}
-.acts{display:flex;justify-content:space-between}
+.acts{display:flex;justify-content:space-around}
 .acts button{display:flex;align-items:center;gap:7px;height:46px;padding:0 8px;font-size:14px;font-weight:500}
 svg.ic{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 [aria-pressed=true]{color:var(--hue)}[aria-pressed=true] svg.ic{fill:currentColor}
@@ -79,7 +79,7 @@ form button{height:46px;padding:0 20px;border-radius:23px;background:var(--hue);
 const CH = JSON.parse(document.getElementById('data').textContent), ALL = CH.flatMap(c => c.reels.map(r => ({...r, c})));
 const $ = i => document.getElementById(i), feed = $('feed'), sheet = $('sheet');
 const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
-const IC = {like: 'M12 20.5C5 15.5 2.8 12 2.8 8.6A4.8 4.8 0 0 1 12 6.7a4.8 4.8 0 0 1 9.2 1.9c0 3.4-2.2 6.9-9.2 11.9Z', save: 'M6 3h12v18l-6-4.5L6 21Z', talk: 'M4 4h16v12H11l-5 4.5V16H4Z', on: 'M4 9v6h4l5 4V5L8 9ZM16.5 8.5a5 5 0 0 1 0 7M19 6a9 9 0 0 1 0 12', off: 'M4 9v6h4l5 4V5L8 9ZM17 9.5l5 5M22 9.5l-5 5'};
+const IC = {like: 'M12 20.5C5 15.5 2.8 12 2.8 8.6A4.8 4.8 0 0 1 12 6.7a4.8 4.8 0 0 1 9.2 1.9c0 3.4-2.2 6.9-9.2 11.9Z', save: 'M6 3h12v18l-6-4.5L6 21Z', talk: 'M4 4h16v12H11l-5 4.5V16H4Z', };
 const ic = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="${IC[n]}"/></svg>`;
 
 /* saved state: this browser first, then the viewer's private database rows */
@@ -107,61 +107,57 @@ const st = r => rows['s-' + r.id] || {}, mine = r => Object.entries(rows).filter
     ls.set(KEY, rows); Object.keys(rows).forEach(push); paint(); drawList(); }, () => {});
 } catch {} })();
 
-/* three video elements are reused, so one tap unlocks sound for the whole feed */
-const pool = [0, 1, 2].map(() => { const v = el('video'); v.playsInline = true; v.loop = true; v.preload = 'auto'; v.setAttribute('playsinline', ''); return v; });
-let tab, reels = [], cur = -1, started = false, muted = false, tT;
+/* three silent video elements are reused for the whole feed */
+const pool = [0, 1, 2].map(() => { const v = el('video'); v.playsInline = true; v.loop = true; v.preload = 'auto'; v.muted = true; v.setAttribute('muted', ''); v.setAttribute('playsinline', ''); return v; });
+let away = false, tab, reels = [], cur = -1, tT;
 const V = i => pool[i % 3], slide = i => feed.children[i], now = () => reels[cur];
 function toast(s) { $('toast').textContent = s; $('toast').hidden = false; clearTimeout(tT); tT = setTimeout(() => $('toast').hidden = true, 2200); }
 function mount(i) { const r = reels[i], v = V(i); if (!r) return;
   if (v.dataset.id !== r.id || v.parentNode !== slide(i).firstChild) { v.pause(); v.dataset.id = r.id; v.style.opacity = 0; slide(i).querySelector('.stage img').after(v); v.src = 'reels/' + r.id + '.mp4'; v.playbackRate = 1; } }
-function play() { const v = V(cur), s = slide(cur); if (!s || !reels.length) return; v.muted = muted; s.classList.remove('paused');
+function play() { const v = V(cur), s = slide(cur); if (!s || !reels.length) return; s.classList.remove('paused');
   v.play().catch(e => { if (e.name !== 'AbortError' && v === V(cur)) s.classList.add('paused'); }); }
 function pause() { V(cur).pause(); slide(cur)?.classList.add('paused'); }
-function start() { started = true; pool.forEach((v, k) => { if (v !== V(cur) && v.src) { v.play().catch(() => {}); v.pause(); } }); play(); }
 function go(i) { if (i === cur || !reels[i]) return; const old = cur; cur = i;
   if (old >= 0 && slide(old)) { V(old).pause(); slide(old).classList.remove('x2'); }
   [i, i + 1, i - 1, ...(i ? [] : [2])].forEach(mount);
   const v = V(i); v.currentTime = 0; v.playbackRate = 1;
   const {c, id} = now(); document.body.style.setProperty('--bg', c.bg); document.body.style.setProperty('--hue', c.hue);
-  if (started) play(); else slide(i).classList.add('paused');
-  ls.set(KEY + '-at', {...(ls.get(KEY + '-at') || {}), tab, [tab]: id}); try { history.replaceState(null, '', '#' + id); } catch {}
+  play();
+  ls.set(KEY + '-at2', {...(ls.get(KEY + '-at2') || {}), tab, [tab]: id}); try { history.replaceState(null, '', '#' + id); } catch {}
   drawList(); }
 pool.forEach(v => { v.onplaying = () => v.style.opacity = 1; v.onseeked = () => { if (v === V(cur)) v.style.opacity = 1; };
   v.ontimeupdate = () => { const k = v.closest('.reel')?.querySelector('.seek'); if (k && v.duration) { const p = 100 * v.currentTime / v.duration; k.value = p; k.style.setProperty('--p', p + '%'); } }; });
 
 const seen = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) go([...feed.children].indexOf(e.target)); }), {root: feed, threshold: .6});
 function paint() { [...feed.children].forEach((s, i) => { const r = reels[i]; if (!r) return; const q = st(r), n = r.comments.length + mine(r).length;
-  s.querySelector('.like').setAttribute('aria-pressed', !!q.liked); s.querySelector('.save').setAttribute('aria-pressed', !!q.saved); s.querySelector('.n').textContent = n;
-  const m = s.querySelector('.mute'); if (m.dataset.m !== String(muted)) { m.dataset.m = muted; m.innerHTML = ic(muted ? 'off' : 'on'); m.setAttribute('aria-label', muted ? 'شغّل الصوت' : 'اكتم الصوت'); } }); }
+  s.querySelector('.like').setAttribute('aria-pressed', !!q.liked); s.querySelector('.save').setAttribute('aria-pressed', !!q.saved); s.querySelector('.n').textContent = n; }); }
 function flip(r, k, v) { const q = {liked: false, saved: false, ...st(r)}; delete q.p; q[k] = v ?? !q[k]; put('s-' + r.id, q); paint(); return q[k]; }
 function open(name, id) {
   tab = name; cur = -1; pool.forEach(v => { v.pause(); v.remove(); delete v.dataset.id; v.removeAttribute('src'); }); seen.disconnect();
   reels = name === 'saved' ? ALL.filter(r => st(r).saved) : ALL.filter(r => r.c.id === name);
   [...$('tabs').children].forEach(b => { const on = b.dataset.t === name; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; if (on) b.scrollIntoView({inline: 'center', block: 'nearest'}); });
   feed.replaceChildren(...reels.map(make));
-  if (!reels.length) { const e = el('div', 'empty'); e.append(el('h2', '', 'ما حفظت شي للحين'), el('p', '', 'اضغط «احفظ» تحت أي ريل، ويطلع لك هنا للمراجعة.')); feed.append(e); $('stitle').textContent = 'المحفوظ'; $('list').replaceChildren(); ls.set(KEY + '-at', {...(ls.get(KEY + '-at') || {}), tab}); return; }
+  if (!reels.length) { const e = el('div', 'empty'); e.append(el('h2', '', 'ما حفظت شي للحين'), el('p', '', 'اضغط «احفظ» تحت أي ريل، ويطلع لك هنا للمراجعة.')); feed.append(e); $('stitle').textContent = 'المحفوظ'; $('list').replaceChildren(); ls.set(KEY + '-at2', {...(ls.get(KEY + '-at2') || {}), tab}); return; }
   const i = Math.max(0, reels.findIndex(r => r.id === id)); feed.style.scrollBehavior = 'auto'; feed.scrollTop = slide(i).offsetTop; paint(); go(i);
   [...feed.children].forEach(s => seen.observe(s)); }
 function make(r) {
   const s = el('article', 'reel'); s.style.cssText = `--g:${r.c.bg};--hue:${r.c.hue}`; s.setAttribute('aria-label', r.title);
   s.innerHTML = `<div class="stage"><img alt="" src="reels/${r.id}.jpg" loading="lazy"><div class="fast">2×</div><div class="play"><svg viewBox="0 0 24 24"><path d="M6 3l15 9-15 9Z"/></svg></div></div>
-  <div class="bar"><button class="peek"></button><div class="acts"><button class="like" aria-pressed="false">${ic('like')}أعجبني</button><button class="talk">${ic('talk')}<span class="n"></span> تعليقات</button><button class="save" aria-pressed="false">${ic('save')}احفظ</button><button class="mute"></button></div><input class="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="موضع الريل"></div>`;
+  <div class="bar"><button class="peek"></button><div class="acts"><button class="like" aria-pressed="false">${ic('like')}أعجبني</button><button class="talk">${ic('talk')}<span class="n"></span> تعليقات</button><button class="save" aria-pressed="false">${ic('save')}احفظ</button></div><input class="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="موضع الريل"></div>`;
   const pk = s.querySelector('.peek'); pk.append(el('b', '', r.comments[0][0] + ' '), r.comments[0][1]);
   pk.onclick = s.querySelector('.talk').onclick = () => toggle(true);
   s.querySelector('.like').onclick = () => flip(r, 'liked');
   s.querySelector('.save').onclick = () => toast(flip(r, 'saved') ? 'انحفظ. تلقاه في تبويب المحفوظ' : 'انشال من المحفوظ');
-  s.querySelector('.mute').onclick = () => { muted = !muted; V(cur).muted = muted; paint(); };
   const k = s.querySelector('.seek'); k.oninput = () => { const v = V(cur); if (v.duration) { v.currentTime = k.value / 100 * v.duration; k.style.setProperty('--p', k.value + '%'); } };
   gestures(s, s.querySelector('.stage'), r); return s; }
 function gestures(s, g, r) {
   let x, y, hold, fast = false, down = false, last = 0, one;
   const end = () => { clearTimeout(hold); down = false; if (fast) { fast = false; V(cur).playbackRate = 1; s.classList.remove('x2'); return true; } };
   g.onpointerdown = e => { if (e.button) return; down = true; x = e.clientX; y = e.clientY; clearTimeout(hold);
-    hold = setTimeout(() => { if (down && started && !V(cur).paused) { fast = true; V(cur).playbackRate = 2; s.classList.add('x2'); } }, 380); };
+    hold = setTimeout(() => { if (down && !V(cur).paused) { fast = true; V(cur).playbackRate = 2; s.classList.add('x2'); } }, 380); };
   g.onpointermove = e => { if (down && !fast && Math.hypot(e.clientX - x, e.clientY - y) > 12) { down = false; clearTimeout(hold); } };
   g.onpointercancel = g.onpointerleave = end; g.oncontextmenu = e => e.preventDefault();
   g.onpointerup = e => { const was = down; if (end() || !was) return;
-    if (!started) return start();
     const t = Date.now();
     if (t - last < 300) { clearTimeout(one); last = 0; flip(r, 'liked', true); const b = g.getBoundingClientRect(), h = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
       h.setAttribute('viewBox', '0 0 24 24'); h.setAttribute('class', 'heart'); h.innerHTML = `<path d="${IC.like}"/>`; h.style.left = e.clientX - b.left + 'px'; h.style.top = e.clientY - b.top + 'px'; g.append(h); setTimeout(() => h.remove(), 800); }
@@ -185,18 +181,18 @@ $('form').onsubmit = e => { e.preventDefault(); const t = $('draft').value.trim(
 $('draft').onkeydown = e => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); $('form').requestSubmit(); } };
 
 /* tabs and keys */
-[...CH.map(c => [c.id, c.name]), ['saved', 'المحفوظ']].forEach(([id, n]) => { const b = el('button', '', n); b.dataset.t = id; b.setAttribute('role', 'tab'); b.onclick = () => open(id, (ls.get(KEY + '-at') || {})[id]); $('tabs').append(b); });
+[...CH.map(c => [c.id, c.name]), ['saved', 'المحفوظ']].forEach(([id, n]) => { const b = el('button', '', n); b.dataset.t = id; b.setAttribute('role', 'tab'); b.onclick = () => open(id, (ls.get(KEY + '-at2') || {})[id]); $('tabs').append(b); });
 const step = d => { const s = slide(cur + d); if (s) s.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'}); };
 addEventListener('keydown', e => { const t = e.target; if (e.key === 'Escape') return toggle(false); if (t.matches('textarea')) return;
   if (t.matches('[role=tab]') && /Arrow(Left|Right)/.test(e.key)) { const n = e.key === 'ArrowLeft' ? t.nextElementSibling : t.previousElementSibling; if (n) { n.focus(); n.click(); } return; }
   if (t.matches('input') || !now()) return;
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); step(e.key === 'ArrowDown' ? 1 : -1); }
-  else if (e.key === ' ' && !t.matches('button')) { e.preventDefault(); started ? (V(cur).paused ? play() : pause()) : start(); }
-  else if (e.key === 'l') flip(now(), 'liked'); else if (e.key === 'm') { muted = !muted; V(cur).muted = muted; paint(); } });
-document.addEventListener('visibilitychange', () => { if (document.hidden && started && cur >= 0) pause(); });
+  else if (e.key === ' ' && !t.matches('button')) { e.preventDefault(); V(cur).paused ? play() : pause(); }
+  else if (e.key === 'l') flip(now(), 'liked'); });
+document.addEventListener('visibilitychange', () => { if (cur < 0 || !reels.length) return; if (document.hidden) { away = !V(cur).paused; V(cur).pause(); } else if (away) play(); });
 new ResizeObserver(() => { if (cur >= 0 && slide(cur)) feed.scrollTop = slide(cur).offsetTop; }).observe(feed);
 
-const boot = d => { const h = location.hash.slice(1), at = ls.get(KEY + '-at') || {}, r = ALL.find(r => r.id === (d.reel || h));
+const boot = d => { const h = location.hash.slice(1), at = ls.get(KEY + '-at2') || {}, r = ALL.find(r => r.id === (d.reel || h));
   if (d.draft) $('draft').value = d.draft;
   if (r) open(r.c.id, r.id); else open(at.tab === 'saved' || CH.some(c => c.id === at.tab) ? at.tab : CH[0].id, at[at.tab]); };
 window.claude?.hot?.snapshot?.(() => ({draft: $('draft').value, reel: now()?.id}));
