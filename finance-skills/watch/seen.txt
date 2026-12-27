@@ -18,6 +18,7 @@ repo:amaanfysal/stock-trading-agent
 repo:amakaio/accounting-skills
 repo:aman4india/trading-skills
 repo:ankur-shharma/investment-committee-skill
+repo:archerstride/ezemal
 repo:ardeneric/finance-skills
 repo:asharudheen-code/swing-study-skill
 repo:askmikeai/personal-finance-skill
@@ -32,6 +33,7 @@ repo:brunogallo/poe-build-skill
 repo:buildsense-ai/pre-dd-workbench
 repo:butterflydive/dlrxdv
 repo:caryjungryu/https-github.com-hany202507-finance-ai-skills
+repo:cezzv0816-max/atlas-risk-guard
 repo:charlie-bu/personal-finance
 repo:chekibjomni-design/sage-x3-skills
 repo:cheng2020qian/buffett-shareholder-letters
@@ -41,6 +43,7 @@ repo:chingfeng2021/claude-financial-data-skill
 repo:chiyu2424/tw-stock-analysis-skill
 repo:cloudsquid/finance-skill-library
 repo:codezaur/fundamentals
+repo:crossproductionsense/dcujyj
 repo:crossproductionsense/fvkvqh
 repo:crossproductionsense/ncnyvt
 repo:crxscent/strata-kit
@@ -50,6 +53,7 @@ repo:danilisk/trader-skills
 repo:deonmenezes/claude-trading-skills
 repo:dhlhyh/dsh-financial-paper-search
 repo:diegos-git/financial-model-skill
+repo:doronsadeh/india-banking-upi
 repo:dudu6776/stock_trend_analysis
 repo:dulatun-source/trading-d-skills
 repo:dwadlane/claude-skills-for-trades
@@ -72,6 +76,7 @@ repo:getlogidata/monyz
 repo:greencoastinvestments/agent-kit
 repo:groundmasterwhisper/jdiqad
 repo:hamzaabduljabbar/autoconst-scope-sheets
+repo:hamzaabduljabbar/cad-cleanup
 repo:hansho-ltd/hansho-supplier-readiness
 repo:hanxu2020/ai-finance-ledger
 repo:haresh33/pabrai
@@ -92,7 +97,9 @@ repo:kashafhusain2008/candle-stick-technical-analysis-project
 repo:kevinchongck123/marketdash-stock-presenter
 repo:kghoff/financial-model
 repo:kingofcode-13/meridian-quant-engine
+repo:klausboeing/klaus-financeiro-skill
 repo:krn-gill/slay-predict-agent-kit
+repo:kshitizsriv/finance-canvas-skill
 repo:kumarmukesh05482-ops/tata-1mg-sql-data-analytics-project-mysql
 repo:kundan121/lean-trading-skills
 repo:kunguma-vishnu/trading-skills
@@ -142,6 +149,7 @@ repo:platongoktug/stock-snapshot-skill
 repo:poetcoderjun/life-quant
 repo:portdive/skills
 repo:prathamdarda2-byte/antigravity-skills-hub
+repo:pravalikanamal77-glitch/skillme-week4-stock-dashboard
 repo:quantset/skills
 repo:ramifarhat861-svg/day-trader-skill-crypto
 repo:ramtraderbook/rtb_financial_ui_audit
@@ -164,6 +172,7 @@ repo:semantius/real-estate-investment-management-playbook
 repo:seniorovercome/meexjy
 repo:seniorovercome/xmxxuy
 repo:shajikfrancis/venturemotion-skills
+repo:shannonlal/finance-skill-evals
 repo:shiladityabiswas92/equity-research-skill
 repo:siddharthagarwal1983/claude-trading-skills-india
 repo:smyers6/finance-accounting-ats-scan
@@ -262,14 +271,18 @@ skill:agentic-assets/corbis-mcp/investment-allocation-brief
 skill:agentii-ai/agentii-investment-intelligence/3-statement
 skill:agentii-ai/agentii-investment-intelligence/audit-xls
 skill:agentii-ai/agentii-investment-intelligence/business-model
+skill:agentii-ai/agentii-investment-intelligence/catalyst-scan
 skill:agentii-ai/agentii-investment-intelligence/challenge
 skill:agentii-ai/agentii-investment-intelligence/chart-patterns
 skill:agentii-ai/agentii-investment-intelligence/clarify
+skill:agentii-ai/agentii-investment-intelligence/clinical-trial-status-tracker
+skill:agentii-ai/agentii-investment-intelligence/company-lifecycle-report
 skill:agentii-ai/agentii-investment-intelligence/competitive
 skill:agentii-ai/agentii-investment-intelligence/competitive-positioning
 skill:agentii-ai/agentii-investment-intelligence/comps
 skill:agentii-ai/agentii-investment-intelligence/constitution
 skill:agentii-ai/agentii-investment-intelligence/converge
+skill:agentii-ai/agentii-investment-intelligence/counter-consensus-screen
 skill:agentii-ai/agentii-investment-intelligence/ct-status-diff
 skill:agentii-ai/agentii-investment-intelligence/currency-analysis
 skill:agentii-ai/agentii-investment-intelligence/dcf
@@ -277,6 +290,7 @@ skill:agentii-ai/agentii-investment-intelligence/ddm-valuation
 skill:agentii-ai/agentii-investment-intelligence/earnings-preview
 skill:agentii-ai/agentii-investment-intelligence/earnings-preview-med
 skill:agentii-ai/agentii-investment-intelligence/earnings-sentiment
+skill:agentii-ai/agentii-investment-intelligence/fda-approval-forecast
 skill:agentii-ai/agentii-investment-intelligence/fda-catalyst-devices
 skill:agentii-ai/agentii-investment-intelligence/fda-catalyst-medicines
 skill:agentii-ai/agentii-investment-intelligence/fda-catalyst-vaccines
@@ -873,6 +887,7 @@ skill:cynco-labs/ai-accounting-skills/classify-transactions
 skill:cynco-labs/ai-accounting-skills/extract-bank-statement
 skill:cynco-labs/ai-accounting-skills/journal-entries
 skill:cynco-labs/ai-accounting-skills/open-fava
+skill:cynco-labs/ai-accounting-skills/prepare-primary-statements
 skill:cynco-labs/ai-accounting-skills/subledger-reconciliations
 skill:cynco-labs/ai-accounting-skills/year-end-adjustments
 skill:d-wwei/openclaw-financial-services/fsi-fa-dcf-model
@@ -1134,6 +1149,7 @@ skill:haskaomni/serenity-skill/buy-side-equity-research-memo
 skill:hc938456/edgartools/edgartools
 skill:herdiansah/antigravity-skills-master/startup-financial-modeling
 skill:hero988/forex-edge-skill/forex-edge
+skill:hhfinai/claude-equity-research-skills/earnings-analysis
 skill:hhfinai/claude-equity-research-skills/growth-stock-analysis
 skill:hhfinai/claude-equity-research-skills/supply-chain-pass-through
 skill:hhfinai/claude-equity-research-skills/thematic-investment-research
@@ -1426,6 +1442,7 @@ skill:kekewater/hermes-skills/lbo-model
 skill:kelvinfkr/company_skill/company-talent-economics
 skill:keupera/niche-seo-content/accounting-bookkeeping-seo
 skill:keupera/niche-seo-content/financial-advisor-seo
+skill:kgan01/ghengis-skills/bookkeeping
 skill:khaled-harthi/saudi-skills/authentica-otp
 skill:khaled-harthi/saudi-skills/moyasar
 skill:kienbui1995/magic-powers/financial-modeling
@@ -2470,6 +2487,7 @@ skill:tradeinsight-info/investment-analysis-skills/dividend-analysis
 skill:tradeinsight-info/investment-analysis-skills/sec-fetch
 skill:tradeinsight-info/investment-analysis-skills/valuation-analysis
 skill:tradermonty/claude-trading-skills/backtest-expert
+skill:tradermonty/claude-trading-skills/blind-backtest-replication
 skill:tradermonty/claude-trading-skills/breadth-chart-analyst
 skill:tradermonty/claude-trading-skills/breakout-breadth-analyzer
 skill:tradermonty/claude-trading-skills/breakout-trade-planner
@@ -2496,6 +2514,7 @@ skill:tradermonty/claude-trading-skills/edge-signal-aggregator
 skill:tradermonty/claude-trading-skills/edge-strategy-designer
 skill:tradermonty/claude-trading-skills/edge-strategy-reviewer
 skill:tradermonty/claude-trading-skills/event-edge-miner
+skill:tradermonty/claude-trading-skills/execution-feasibility-analyzer
 skill:tradermonty/claude-trading-skills/exit-manager
 skill:tradermonty/claude-trading-skills/exposure-coach
 skill:tradermonty/claude-trading-skills/failed-rally-screener
@@ -2509,6 +2528,7 @@ skill:tradermonty/claude-trading-skills/japan-trader-tax-guide
 skill:tradermonty/claude-trading-skills/kanchi-dividend-review-monitor
 skill:tradermonty/claude-trading-skills/kanchi-dividend-sop
 skill:tradermonty/claude-trading-skills/kanchi-dividend-us-tax-accounting
+skill:tradermonty/claude-trading-skills/lookahead-bias-tester
 skill:tradermonty/claude-trading-skills/macro-regime-detector
 skill:tradermonty/claude-trading-skills/manifoldbt-backtester
 skill:tradermonty/claude-trading-skills/market-breadth-analyzer
@@ -2525,6 +2545,7 @@ skill:tradermonty/claude-trading-skills/portfolio-manager
 skill:tradermonty/claude-trading-skills/position-sizer
 skill:tradermonty/claude-trading-skills/pre-trade-discipline-gate
 skill:tradermonty/claude-trading-skills/quant-method-selector
+skill:tradermonty/claude-trading-skills/rebound-episode-analyzer
 skill:tradermonty/claude-trading-skills/relative-strength-ranker
 skill:tradermonty/claude-trading-skills/residual-edge-analyzer
 skill:tradermonty/claude-trading-skills/scenario-analyzer
@@ -2539,6 +2560,7 @@ skill:tradermonty/claude-trading-skills/stockbee-episodic-pivot-analyzer
 skill:tradermonty/claude-trading-skills/stockbee-exhaustion-hammer-screener
 skill:tradermonty/claude-trading-skills/stockbee-momentum-burst-screener
 skill:tradermonty/claude-trading-skills/stockbee-setup-fluency-trainer
+skill:tradermonty/claude-trading-skills/strategy-ablation-analyzer
 skill:tradermonty/claude-trading-skills/strategy-pivot-designer
 skill:tradermonty/claude-trading-skills/strategy-portfolio-analyzer
 skill:tradermonty/claude-trading-skills/strategy-research-journal
