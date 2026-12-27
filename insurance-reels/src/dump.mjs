@@ -1,0 +1,3 @@
+import {writeFileSync} from 'fs'; import {chapters} from './content.mjs';
+const clean = s => s.replace(/<annotation[^]*?<\/annotation>/g, m => ' ' + m.replace(/<[^>]+>/g, '') + ' ').replace(/<span class="katex-html"[^]*$/, '').replace(/<math[^]*?<semantics>/g, '').replace(/<svg[^]*?<\/svg>/g, ' ');
+writeFileSync('build/shown.json', JSON.stringify(chapters.flatMap(c => c.reels.map(r => ({id: r.id, screen: r.steps.flatMap(s => s.slice(1)).filter(x => x.html).map(x => { const a = [...x.html.matchAll(/<annotation[^>]*>([^]*?)<\/annotation>/g)].map(m => m[1]); return a.length ? a.join(' ') : x.html.replace(/<[^>]+>/g, ' '); }), comments: r.comments.map(c => c.join(' | ').replace(/<[^>]+>/g, ''))})))));
