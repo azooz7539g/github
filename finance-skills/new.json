@@ -1,6 +1,25 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "days": [
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "name": "whats-priced-in",
+     "repo": "finquest-kr/us-stock-mcp",
+     "path": "skills/whats-priced-in",
+     "fits": "yes",
+     "iv": "model",
+     "what": "تقييم عكسي (Reverse DCF): تبدأ من سعر السهم وتحسب كم لازم ينمو التدفق النقدي الحر سنوياً عشان يكون السعر منطقياً.",
+     "why": "تغيّر سؤالك من «هل السهم غالٍ؟» إلى «وش لازم يصير عشان يستاهل سعره، وهل حققته الشركة من قبل؟».",
+     "note": "جديدة في الفحص. للأسهم الأمريكية فقط، وبياناتها من خادم طرف ثالث اسمه FinQuest. قُرئت التعليمات ومعادلة الحساب وهي سليمة، وما جُرّبت.",
+     "key": false,
+     "created": "2026-12-22",
+     "stars": 1,
+     "cmd": "/plugin marketplace add finquest-kr/us-stock-mcp\n/plugin install us-stock@finquest"
+    }
+   ]
+  },
   {
    "date": "2026-12-27",
    "items": [
