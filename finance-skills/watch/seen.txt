@@ -8,12 +8,14 @@ repo:aamacmillan/capital-allocator-skills
 repo:abhijit-003/nse-trader-skills
 repo:abin310306-spec/comtrade-dashboard-skill
 repo:adilfaraz-ml/engineering-partner-skill
+repo:aertonsegundo/agent-engineering-skills
 repo:ai4life-institute/algoiq-plugin
 repo:aikidojunky/gex-valuation-screen
 repo:aishwariyakk/adk-agent-hillclimbing-autoraters
 repo:akshtx/claude-trading-skills-india
 repo:alfredqianqian/business-investment-intelligence
 repo:algermakiputin/personal-finance-skills
+repo:alibabadamo888/today-us-stock-analysis
 repo:amaanfysal/stock-trading-agent
 repo:amakaio/accounting-skills
 repo:aman4india/trading-skills
@@ -54,6 +56,7 @@ repo:ctmh/finance-skill
 repo:danelfin/skills
 repo:danilisk/trader-skills
 repo:deonmenezes/claude-trading-skills
+repo:desai2611-lang/finance-skills
 repo:dhlhyh/dsh-financial-paper-search
 repo:diegos-git/financial-model-skill
 repo:doronsadeh/india-banking-upi
@@ -92,9 +95,12 @@ repo:htfdca/long-or-short-video
 repo:huajiaoke-ai/a-share-agent-skills
 repo:huercong418-hec/muse-agent-skills
 repo:iamkorun/poe2-agent-skill
+repo:iibleckii/pocketplan-android
+repo:ishaparab494-arch/finanacebuddy.
 repo:itsdkg/deskfund
 repo:jackyphan201/crypto-trading-skills
 repo:jakeschincariol/oracle-skill
+repo:jandiniz/investment-research-partner
 repo:jingerzz/clarion-zo-handoff
 repo:kabilesh-t/options-trader
 repo:kareem-eng-byte/egx-halal-stock-advisor-skill
@@ -124,11 +130,13 @@ repo:marciosaraujo/skill-consultor-financeiro
 repo:markettrace/markettrace-trading-skills
 repo:maruftak/honest-stock-analyst
 repo:matveygreschner/taxkit
+repo:maverickmaltin/day-trader-skill
 repo:mcncarl/yichen-research-skill
 repo:mecomarine/skillvault
 repo:mehdi-ib/finance-skills
 repo:micu-miracoli/business-plan
 repo:mim1hat-prog/finance-skills
+repo:minstar/haru-tools
 repo:moeinxyz/trading212-mcp
 repo:mohabbbb/any-video-skills
 repo:mosquitozwx/stock-wave-analysis
@@ -137,13 +145,17 @@ repo:mubloxi/gold-trader-skill
 repo:myappz-ai/ai-agentic-saas
 repo:nadirblazesoar/bqkvcp
 repo:nao787/trading-workbench
+repo:nekt0/wall-street-skills
+repo:nexara-global/paprel-claude-plugin
 repo:nickszy/invest-skills
+repo:niftyscanner/claude-trading-prompts
 repo:niftytrader36/india-swing-trader
 repo:nikhilmungale/arthalens
 repo:nimisha-19/daily-market-brief
 repo:niravrvaghasiya/trading-research-skills
 repo:nitroxinteligence/skill-finance-builder
 repo:nkink/openkindart
+repo:nomaan2006/financeforcast_task1-skillme-
 repo:nour-darwiche/arabic-financial-reports-skill
 repo:nurmuhammadou/institutional-slidecraft
 repo:nurs313/kz-finance-skills
@@ -167,6 +179,7 @@ repo:redsandr/fskill
 repo:relativityai/relativity-hub
 repo:relocash/finplan-skill
 repo:rendergoblin-112/animated-money-docs
+repo:rgwarrior/aurora-intelligence
 repo:richkeyricks/autonomous-agentic-ai-io-income-outcome-skill
 repo:risootooo/nse-claude-skills
 repo:rksingh29/claude-trading-skills-nse
@@ -174,6 +187,7 @@ repo:rksingh29/mcp-claude-trading-workflow
 repo:rubendatalized/demo-powerbi
 repo:ryandril/analyst-desk
 repo:saifmhalrefay/trading-desk
+repo:saitatter/poe2-build-tools
 repo:saizul/ecommerce-ops-skills
 repo:sarajdawar13-sketch/finance-analytics-projects
 repo:sazzadesrm/php-laravel-webapp-skill-sazzad
@@ -2252,6 +2266,7 @@ skill:sickn33/agentic-awesome-skills/quant-analyst
 skill:sickn33/agentic-awesome-skills/startup-business-analyst-financial-projections
 skill:sickn33/agentic-awesome-skills/xvary-stock-research
 skill:sifenfisaha/forex-analyst-skill/forex-analyst
+skill:signetloom/signetloom-skills/sec-edgar-form-d-funding-leads
 skill:silviobaratto/claude-agent-skills/yfinance
 skill:simbajigege/book2skills/clash-cultures-investment-speculation-bogle
 skill:simbajigege/book2skills/common-sense-index-investing-bogle
@@ -2291,6 +2306,7 @@ skill:skills-il/tax-and-finance/tase-stock-analysis
 skill:skills-il/tax-and-finance/tranzila-payment-gateway
 skill:skills.volces.com/a-share-dcf-valuation
 skill:skills.volces.com/afrexai-personal-finance
+skill:skills.volces.com/akshare-stock
 skill:skills.volces.com/akshare-stock-analysis
 skill:skills.volces.com/anygen-financial-research
 skill:skills.volces.com/astock-multiagent-research
@@ -2311,6 +2327,7 @@ skill:skills.volces.com/daily-stock-analysis
 skill:skills.volces.com/dcf
 skill:skills.volces.com/earnings-reader
 skill:skills.volces.com/earnings-tracker
+skill:skills.volces.com/eastmoney-stock
 skill:skills.volces.com/equity-research
 skill:skills.volces.com/finance-accounting
 skill:skills.volces.com/finance-data
@@ -2639,6 +2656,7 @@ skill:walrusquant/sports-analytic-skills/leakage-audit
 skill:walrusquant/sports-analytic-skills/predictive-modeling
 skill:walter102202/finance/finance-equity-research
 skill:wangwllu/sec-finance/sec-finance
+skill:wealth-reader/wealthreader-skills/wealthreader-integration
 skill:wentorai/research-plugins/economics-skills
 skill:wentorai/research-plugins/finance-skills
 skill:whatis.vip/dcf-three-scenario
@@ -2653,8 +2671,10 @@ skill:wind-alice/alicemarket/earnings-momentum-setup-skill
 skill:wind-alice/alicemarket/earnings-preview-skill
 skill:wind-alice/alicemarket/earnings-reaction-interpreter-skill
 skill:wind-alice/alicemarket/equity-investment-thesis
+skill:wind-alice/alicemarket/hot-stock-quick-read-skill
 skill:wind-alice/alicemarket/mx-finance-data
 skill:wind-alice/alicemarket/stock-first-look-skill
+skill:wind-alice/alicemarket/stock-research-memo-writer-skill
 skill:wind-alice/alicemarket/valuation-pricing-framework
 skill:wind-alice/alicemarket/valuation-snapshot-skill
 skill:wind-alice/alicemarket/wind-find-finance-skill
@@ -2671,6 +2691,7 @@ skill:xbtlin/ai-berkshire/investment-memo-craft
 skill:xbtlin/ai-berkshire/investment-research
 skill:xbtlin/ai-berkshire/investment-team
 skill:xdnloveme/equity-research-skill/equity-research-brief
+skill:xjli360/sealeap-ecommerce-skills/sealeap-ozon-unit-economics
 skill:xvary-research/claude-code-stock-analysis-skill/xvary-stock-research
 skill:xvhaoran778-cyber/serenity.skill/serenity-chokepoint-investing
 skill:yann-lauwers/skills/enable-banking
