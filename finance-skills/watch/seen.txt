@@ -22,7 +22,9 @@ repo:aman4india/trading-skills
 repo:ankur-shharma/investment-committee-skill
 repo:archerstride/ezemal
 repo:ardeneric/finance-skills
+repo:arthur-leoai/amazon-fba-inventory-analysis-skill
 repo:asharudheen-code/swing-study-skill
+repo:asimcreative/stock-research-skills
 repo:askmikeai/personal-finance-skill
 repo:authrain-cloud-abdullahformuli/trading_skills
 repo:azharthegreat/netsuite-agent-skills
@@ -30,6 +32,7 @@ repo:beatriznunes-dev/skill_finance
 repo:benthepythondev00/coingecko-crypto-intelligence-skill
 repo:bharinosha/stock-research
 repo:bhattdipen9/financial-modeling-workflow
+repo:bhaweshtibrewal/chief-financial-officer-agent
 repo:blature/vigil-trading-skills
 repo:brunogallo/poe-build-skill
 repo:buildsense-ai/pre-dd-workbench
@@ -57,12 +60,14 @@ repo:danelfin/skills
 repo:danilisk/trader-skills
 repo:deonmenezes/claude-trading-skills
 repo:desai2611-lang/finance-skills
+repo:dharmeshpatelkr/https-github.com-jakeschincariol-day-trader-skill
 repo:dhlhyh/dsh-financial-paper-search
 repo:diegos-git/financial-model-skill
 repo:doronsadeh/india-banking-upi
 repo:dudu6776/stock_trend_analysis
 repo:dulatun-source/trading-d-skills
 repo:dwadlane/claude-skills-for-trades
+repo:electric-goat-media/roi-fyi-agents
 repo:engalhassan404/fx-trader-skill
 repo:etherstrings/hk-cigarbutt-daimi
 repo:etherstrings/us-lowpos-fig
@@ -73,6 +78,7 @@ repo:fairvenue/stock-analysis
 repo:faisal-mahmud/planner
 repo:fast-forward-innovation/accounting-migration-skills
 repo:fenderxu/stock-workflow-kit
+repo:finance-destination/finance-ai-toolkit
 repo:finquest-kr/us-stock-mcp
 repo:forcechelocate/zlcdum
 repo:forcescreenconceal83/gjmmdl
@@ -83,6 +89,7 @@ repo:gatsby311/finance-research-workflow
 repo:getlogidata/monyz
 repo:greencoastinvestments/agent-kit
 repo:groundmasterwhisper/jdiqad
+repo:haider174986/claude-trading-skills-mt5
 repo:hamzaabduljabbar/autoconst-scope-sheets
 repo:hamzaabduljabbar/cad-cleanup
 repo:hansho-ltd/hansho-supplier-readiness
@@ -102,6 +109,8 @@ repo:jackyphan201/crypto-trading-skills
 repo:jakeschincariol/oracle-skill
 repo:jandiniz/investment-research-partner
 repo:jingerzz/clarion-zo-handoff
+repo:jmperezuclagt/home-automation-skills
+repo:jtraan/trading-indicator-builder
 repo:kabilesh-t/options-trader
 repo:kareem-eng-byte/egx-halal-stock-advisor-skill
 repo:karthikrshet/seed-skill
@@ -117,11 +126,13 @@ repo:kundan121/lean-trading-skills
 repo:kunguma-vishnu/trading-skills
 repo:kylonai/self-driving-finance
 repo:lanyangyang-1-cloud/finance-master
+repo:lfeai/ai-skills
 repo:lh2-ai/finance-profiler-l1
 repo:lilikevin/finance-manager
 repo:litmustrade/litmus-trade-skill
 repo:longyun001/multi-agent-stock-analysis
 repo:loopfour/loopfour-plugin
+repo:m3ngyang/feidee-cli
 repo:maassaf/claude-trading-skills
 repo:macroplane/ai-finance-and-trading-skills
 repo:makeev/alphai-holiday-skills
@@ -182,6 +193,7 @@ repo:rendergoblin-112/animated-money-docs
 repo:rgwarrior/aurora-intelligence
 repo:richkeyricks/autonomous-agentic-ai-io-income-outcome-skill
 repo:risootooo/nse-claude-skills
+repo:ritonchain/ai-trader-2027
 repo:rksingh29/claude-trading-skills-nse
 repo:rksingh29/mcp-claude-trading-workflow
 repo:rubendatalized/demo-powerbi
@@ -235,8 +247,10 @@ repo:wsrwpb4r8f-hue/finance-research-helper-
 repo:xdhruv/claude-trading-skills-india-mv
 repo:xiaciyiding24/app-home-monitor
 repo:xiaciyiding24/fin-marketing-materials
+repo:xiaciyiding24/fund-advisor
 repo:xiaciyiding24/heshen-chief-secretary
 repo:xiaciyiding24/index-advisor
+repo:yesbusiness-ch/swiss-accounting-skills
 repo:yilmazkavakcioglu/claude-small-account-trader
 repo:yinchengai/yincheng-agent-skills
 repo:yitsymc/financial-news-research
@@ -2125,6 +2139,7 @@ skill:qiangqiang233/china-stock-analysis/china-stock-analysis
 skill:qinyan-ai/qinyan-academic-skills/edgartools
 skill:qiyascc/ai-skills/ad-budget-planner
 skill:qiyascc/ai-skills/trading-desk
+skill:qmeasure/codex-financial-cn/equity-research
 skill:qodex-ai/ai-agent-skills/financial-analysis-agent
 skill:quantset/skills/dcf-valuation
 skill:quantumquirkxyz/skills-quirk/finance-dcf
@@ -2504,6 +2519,7 @@ skill:thecraighewitt/skills/financial-review
 skill:theneoai/awesome-skills/jpmorgan-banker
 skill:thiagofernandes1987-create/apex/equity-research
 skill:thoven-corp/agent-skills/weekly-cfo-checkin
+skill:tiantizz/equity-research-report-skill/equity-research-report
 skill:tifandotme/dotfiles/actual-budget-api-expert
 skill:tigersking520/stock-analysis-skill/stock-analysis
 skill:tiggy-nov/reverse-vc/venture-scale-assessment

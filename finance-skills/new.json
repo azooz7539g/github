@@ -1,6 +1,63 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "days": [
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "name": "annual-report-reader",
+     "repo": "asimcreative/stock-research-skills",
+     "path": "skills/annual-report-reader",
+     "fits": "yes",
+     "iv": "read",
+     "what": "ترتيب واضح لقراءة التقرير السنوي: تبدأ بتقرير المراجع ثم القطاعات والقوائم والإيضاحات، وتنتهي بكلمة رئيس المجلس.",
+     "why": "تعطيك صفحة ملخص جاهزة، وكل رقم فيها برقم صفحته. تنفع لأي سوق، ومنه تداول.",
+     "note": "جديدة في الفحص، والمستودع أُنشئ اليوم. لازم تعطيها التقرير. قُرئت كاملة وما جُرّبت.",
+     "key": false,
+     "created": "2026-12-30",
+     "stars": 0
+    },
+    {
+     "name": "cash-flow-quality-check",
+     "repo": "asimcreative/stock-research-skills",
+     "path": "skills/cash-flow-quality-check",
+     "fits": "yes",
+     "iv": "read",
+     "what": "تختبر هل الربح يتحول إلى نقد فعلي، وتحسب التدفق النقدي الحر (FCF) بتعريف واحد ثابت مع عقود الإيجار حسب IFRS 16.",
+     "why": "تكشف شركة تعلن أرباحاً وهي تحرق نقداً. وتناسب الشركات السعودية لأنها تطبق معايير IFRS.",
+     "note": "جديدة في الفحص، والمستودع أُنشئ اليوم. قُرئت كاملة وما جُرّبت.",
+     "key": false,
+     "created": "2026-12-30",
+     "stars": 0
+    },
+    {
+     "name": "discounted-cash-flow-basics",
+     "repo": "asimcreative/stock-research-skills",
+     "path": "skills/discounted-cash-flow-basics",
+     "fits": "yes",
+     "iv": "model",
+     "what": "نموذج DCF مبسط على مرحلتين مع جدول حساسية وتقييم عكسي يحسب النمو اللي يفترضه السعر.",
+     "why": "أفضل بداية لفهم DCF قبل النماذج الكبيرة، وتنبهك على الأخطاء الشائعة مثل حساب النقد مرتين.",
+     "note": "جديدة في الفحص، والمستودع أُنشئ اليوم. قُرئت كاملة، وروجع مثالها بحساب مستقل وطلع صحيحاً. ما جُرّبت المهارة نفسها.",
+     "key": false,
+     "created": "2026-12-30",
+     "stars": 0
+    },
+    {
+     "name": "dividend-sustainability-check",
+     "repo": "asimcreative/stock-research-skills",
+     "path": "skills/dividend-sustainability-check",
+     "fits": "yes",
+     "iv": "read",
+     "what": "تفحص هل التوزيعات مغطاة من الأرباح ومن التدفق النقدي، ووش ممكن يسبب خفضها.",
+     "why": "تعرف متى يكون العائد العالي فرصة ومتى يكون فخاً.",
+     "note": "جديدة في الفحص، والمستودع أُنشئ اليوم. لازم تعطيها السعر والتوزيعات. قُرئت وما جُرّبت.",
+     "key": false,
+     "created": "2026-12-30",
+     "stars": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "items": [
