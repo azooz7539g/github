@@ -1,6 +1,50 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "days": [
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "name": "quarterly-results-review",
+     "repo": "asimcreative/stock-research-skills",
+     "path": "skills/quarterly-results-review",
+     "fits": "yes",
+     "iv": "read",
+     "what": "مراجعة نتائج الربع بترتيب ثابت: الإيرادات والهوامش والبنود الاستثنائية وربحية السهم والنقد والتوجيهات.",
+     "why": "تعلمك تستخرج نقد الربع لوحده من الأرقام التراكمية، وتقارن بنفس الربع من السنة الماضية.",
+     "note": "أول مرة تنضاف للدليل، والمستودع من 30 ديسمبر. لازم تعطيها إعلان النتائج. قُرئت كاملة وما جُرّبت.",
+     "key": false,
+     "created": "2026-12-30",
+     "stars": 0
+    },
+    {
+     "name": "valuation-multiples-basics",
+     "repo": "asimcreative/stock-research-skills",
+     "path": "skills/valuation-multiples-basics",
+     "fits": "yes",
+     "iv": "model",
+     "what": "تشرح وتحسب المضاعفات مثل P/E وEV/EBITDA، وتبني قيمة المنشأة (EV) بنداً بنداً.",
+     "why": "المضاعفات أكثر طريقة تقييم يستخدمها المحللون، وهنا تفهم متى يكون المضاعف المنخفض فخاً.",
+     "note": "أول مرة تنضاف للدليل، والمستودع من 30 ديسمبر. قُرئت كاملة، وروجع مثالها يدوياً وطلع صحيحاً. ما جُرّبت المهارة نفسها.",
+     "key": false,
+     "created": "2026-12-30",
+     "stars": 0
+    },
+    {
+     "name": "portfolio-ledger-reconciler",
+     "repo": "tradermonty/claude-trading-skills",
+     "path": "skills/portfolio-ledger-reconciler",
+     "fits": "later",
+     "iv": "port",
+     "what": "تعيد بناء نقد المحفظة وأسهمها وصافي قيمتها يوماً بيوم، وتطلع أول يوم اختلف فيه السجل.",
+     "why": "تفهم أثر التسوية والتوزيعات والتجزئة على رصيد المحفظة، وهذا شغل عمليات الصناديق.",
+     "note": "جديدة في الفحص. متقدمة وتحتاج سجل صفقات مرتب بعملة واحدة. قُرئت تعليماتها وما جُرّبت.",
+     "key": false,
+     "created": "2025-10-19",
+     "stars": 11510
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "items": [
