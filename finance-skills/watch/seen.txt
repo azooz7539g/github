@@ -13,6 +13,7 @@ repo:ai4life-institute/algoiq-plugin
 repo:aikidojunky/gex-valuation-screen
 repo:aishwariyakk/adk-agent-hillclimbing-autoraters
 repo:akshtx/claude-trading-skills-india
+repo:alabsgold/project-finance-skills
 repo:alfredqianqian/business-investment-intelligence
 repo:algermakiputin/personal-finance-skills
 repo:alibabadamo888/today-us-stock-analysis
@@ -23,6 +24,7 @@ repo:ankur-shharma/investment-committee-skill
 repo:archerstride/ezemal
 repo:ardeneric/finance-skills
 repo:arthur-leoai/amazon-fba-inventory-analysis-skill
+repo:asdf12138/honghao-cycle-strategy
 repo:asharudheen-code/swing-study-skill
 repo:asimcreative/stock-research-skills
 repo:askmikeai/personal-finance-skill
@@ -40,6 +42,7 @@ repo:buildsense-ai/pre-dd-workbench
 repo:busyclasher/fund-facts-skills
 repo:butterflydive/dlrxdv
 repo:butterflydive/yfkojs
+repo:carljibrilsulaimanii/elective-claude-skill
 repo:caryjungryu/https-github.com-hany202507-finance-ai-skills
 repo:cezzv0816-max/atlas-risk-guard
 repo:charlie-bu/personal-finance
@@ -66,6 +69,7 @@ repo:dhlhyh/dsh-financial-paper-search
 repo:diegos-git/financial-model-skill
 repo:dingxx912/huang-stock-investing-skill
 repo:doronsadeh/india-banking-upi
+repo:dramer/financial-institution-skills
 repo:dudu6776/stock_trend_analysis
 repo:dulatun-source/trading-d-skills
 repo:dwadlane/claude-skills-for-trades
@@ -105,6 +109,7 @@ repo:huajiaoke-ai/a-share-agent-skills
 repo:huercong418-hec/muse-agent-skills
 repo:iamkorun/poe2-agent-skill
 repo:iibleckii/pocketplan-android
+repo:iikx8ii/game-idea-validation
 repo:ishaparab494-arch/finanacebuddy.
 repo:itsdkg/deskfund
 repo:jackyphan201/crypto-trading-skills
@@ -176,6 +181,7 @@ repo:nurmuhammadou/institutional-slidecraft
 repo:nurs313/kz-finance-skills
 repo:oldcai/wealth-day-skill
 repo:oliver-zhao/stock-analysis-brief
+repo:opscout-us/options-wheel
 repo:orrrge/personal-finance-analysis-skill
 repo:oxforce/china-tax-mcp
 repo:patelmiteshldrp6-star/claude-trading-skills
@@ -2255,6 +2261,7 @@ skill:sdrplk/finance-audit/finance-audit
 skill:seaworld008/commonly-used-high-value-skills/financial-data-collector
 skill:seb1n/awesome-ai-agent-skills/financial-modeling
 skill:seb1n/awesome-ai-agent-skills/financial-report-generation
+skill:sector-skills/nonprofit-skills/nonprofit-community-facilities-finance
 skill:sentisenseapp/skills/stock-earnings-analysis
 skill:sentisenseapp/skills/stock-market-dashboard
 skill:sentisenseapp/skills/stock-screener
@@ -2506,6 +2513,7 @@ skill:tawf-labs/agent_skills/sharia-screening
 skill:tawf-labs/agent_skills/zakat-calculator
 skill:taxueseek/taxue-invest/fund-investment-guide
 skill:tcn33/up-banking-api-skill/up-api
+skill:tcsenpai/selfoffice/personal-finance
 skill:techhorizonlabs/gearlist/us-sec-edgar
 skill:telesherpa/skill-telesherpa-com/deal-screening-portfolio-monitoring
 skill:ternary-ai/skills/equity-research-report
@@ -2547,6 +2555,9 @@ skill:tradeinsight-info/investment-analysis-skills/cash-flow-analysis
 skill:tradeinsight-info/investment-analysis-skills/dividend-analysis
 skill:tradeinsight-info/investment-analysis-skills/sec-fetch
 skill:tradeinsight-info/investment-analysis-skills/valuation-analysis
+skill:tradermonty/claude-trading-skills/adaptive-position-sizer
+skill:tradermonty/claude-trading-skills/ai-judgment-backtester
+skill:tradermonty/claude-trading-skills/ai-trade-opportunity-ranker
 skill:tradermonty/claude-trading-skills/backtest-expert
 skill:tradermonty/claude-trading-skills/blind-backtest-replication
 skill:tradermonty/claude-trading-skills/breadth-chart-analyst
@@ -2584,6 +2595,7 @@ skill:tradermonty/claude-trading-skills/forward-test-designer
 skill:tradermonty/claude-trading-skills/ftd-detector
 skill:tradermonty/claude-trading-skills/futures-position-sizer
 skill:tradermonty/claude-trading-skills/fxmacrodata-calendar
+skill:tradermonty/claude-trading-skills/genetic-strategy-search
 skill:tradermonty/claude-trading-skills/ibd-distribution-day-monitor
 skill:tradermonty/claude-trading-skills/institutional-flow-tracker
 skill:tradermonty/claude-trading-skills/intraday-market-state-builder
@@ -2612,6 +2624,7 @@ skill:tradermonty/claude-trading-skills/pre-trade-discipline-gate
 skill:tradermonty/claude-trading-skills/quant-method-selector
 skill:tradermonty/claude-trading-skills/rebound-episode-analyzer
 skill:tradermonty/claude-trading-skills/relative-strength-ranker
+skill:tradermonty/claude-trading-skills/research-sequence-runner
 skill:tradermonty/claude-trading-skills/residual-edge-analyzer
 skill:tradermonty/claude-trading-skills/scenario-analyzer
 skill:tradermonty/claude-trading-skills/sector-analyst
@@ -2636,6 +2649,7 @@ skill:tradermonty/claude-trading-skills/technical-analyst
 skill:tradermonty/claude-trading-skills/theme-detector
 skill:tradermonty/claude-trading-skills/trade-hypothesis-ideator
 skill:tradermonty/claude-trading-skills/trade-performance-coach
+skill:tradermonty/claude-trading-skills/trade-signal-monitor
 skill:tradermonty/claude-trading-skills/trader-memory-core
 skill:tradermonty/claude-trading-skills/trading-skills-navigator
 skill:tradermonty/claude-trading-skills/trading-strategy-auditor
@@ -2670,6 +2684,7 @@ skill:viethahong/business-skills/unit-economics
 skill:vimukthirajapaksha/agent-skills/set-up-wso2-open-banking
 skill:vinceservidad/marketingskills/17-unit-economics
 skill:vinitjhawar/opencouncil/cfo
+skill:viprasol-tech/claude-trading-skills/mql5-ea-builder
 skill:viprasol-tech/claude-trading-skills/position-sizing
 skill:viprasol-tech/financial-statement-analysis/financial-statement-analysis
 skill:virattt/dexter/dcf-valuation
